@@ -1,0 +1,3890 @@
+# ----------------------------------------
+# Visão geral da aquisição
+# Conta: Mello Imóveis - Site
+# Propriedade: Mello site - GA4
+# ----------------------------------------
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Nª semana,Usuários ativos
+0000,139
+0001,582
+0002,670
+0003,1679
+0004,1414
+0005,2369
+0006,1080
+0007,626
+0008,772
+0009,650
+0010,694
+0011,810
+0012,957
+0013,1124
+0014,1022
+0015,1352
+0016,878
+0017,341
+
+# Data de início: 20250101
+# Data de término: 20250429
+Nª semana,Usuários ativos
+0000,228
+0001,484
+0002,776
+0003,687
+0004,521
+0005,2
+0006,345
+0007,684
+0008,592
+0009,462
+0010,536
+0011,589
+0012,680
+0013,690
+0014,670
+0015,644
+0016,622
+0017,379
+
+# Data de início: 20260101
+# Data de término: 20260429
+Nª semana,Novos usuários
+0000,115
+0001,488
+0002,550
+0003,1587
+0004,1298
+0005,2251
+0006,952
+0007,515
+0008,640
+0009,526
+0010,552
+0011,685
+0012,868
+0013,1033
+0014,911
+0015,1252
+0016,781
+0017,290
+
+# Data de início: 20250101
+# Data de término: 20250429
+Nª semana,Novos usuários
+0000,197
+0001,414
+0002,667
+0003,579
+0004,427
+0005,0
+0006,302
+0007,607
+0008,491
+0009,391
+0010,447
+0011,494
+0012,589
+0013,590
+0014,565
+0015,563
+0016,523
+0017,305
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Grupo principal de canais do primeiro usuário (Agrupamento de canais padrão),Novos usuários
+Direct,9018
+Organic Search,4717
+Paid Social,990
+Organic Social,484
+Referral,53
+Paid Search,0
+Display,0
+Unassigned,27
+Cross-network,0
+Organic Video,5
+
+# Data de início: 20250101
+# Data de término: 20250429
+Grupo principal de canais do primeiro usuário (Agrupamento de canais padrão),Novos usuários
+Direct,1743
+Organic Search,4734
+Paid Social,0
+Organic Social,250
+Referral,588
+Paid Search,553
+Display,253
+Unassigned,2
+Cross-network,18
+Organic Video,10
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Grupo principal de canais da sessão (Agrupamento de canais padrão),Sessões
+Organic Search,9824
+Direct,11248
+Referral,276
+Paid Social,1056
+Organic Social,633
+Paid Search,0
+Display,0
+Unassigned,61
+Organic Video,9
+Cross-network,0
+
+# Data de início: 20250101
+# Data de término: 20250429
+Grupo principal de canais da sessão (Agrupamento de canais padrão),Sessões
+Organic Search,7705
+Direct,3441
+Referral,1272
+Paid Social,0
+Organic Social,262
+Paid Search,726
+Display,276
+Unassigned,84
+Organic Video,15
+Cross-network,13
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Sessão da campanha do Google Ads,Sessões
+Colcha,0
+
+# Data de início: 20250101
+# Data de término: 20250429
+Sessão da campanha do Google Ads,Sessões
+Colcha,975
+
+#  
+# Data de início: 20251230
+# Data de término: 20260428
+Coorte,Valor médio de 120 dias
+0000,0
+0001,0
+0002,0
+0003,0
+0004,0
+0005,0
+0006,0
+0007,0
+0008,0
+0009,0
+0010,0
+0011,0
+0012,0
+0013,0
+0014,0
+0015,0
+0016,0
+0017,0
+0018,0
+0019,0
+0020,0
+0021,0
+0022,0
+0023,0
+0024,0
+0025,0
+0026,0
+0027,0
+0028,0
+0029,0
+0030,0
+0031,0
+0032,0
+0033,0
+0034,0
+0035,0
+0036,0
+0037,0
+0038,0
+0039,0
+0040,0
+0041,0
+0042,0
+0043,0
+0044,0
+0045,0
+0046,0
+0047,0
+0048,0
+0049,0
+0050,0
+0051,0
+0052,0
+0053,0
+0054,0
+0055,0
+0056,0
+0057,0
+0058,0
+0059,0
+0060,0
+0061,0
+0062,0
+0063,0
+0064,0
+0065,0
+0066,0
+0067,0
+0068,0
+0069,0
+0070,0
+0071,0
+0072,0
+0073,0
+0074,0
+0075,0
+0076,0
+0077,0
+0078,0
+0079,0
+0080,0
+0081,0
+0082,0
+0083,0
+0084,0
+0085,0
+0086,0
+0087,0
+0088,0
+0089,0
+0090,0
+0091,0
+0092,0
+0093,0
+0094,0
+0095,0
+0096,0
+0097,0
+0098,0
+0099,0
+0100,0
+0101,0
+0102,0
+0103,0
+0104,0
+0105,0
+0106,0
+0107,0
+0108,0
+0109,0
+0110,0
+0111,0
+0112,0
+0113,0
+0114,0
+0115,0
+0116,0
+0117,0
+0118,0
+0119,0
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Página de destino + string de consulta,Impressões orgânicas da Pesquisa Google
+/,26471
+/o-que-e-penthouse/,0
+/comprar-apartamento-em-higienopolis/,0
+/comprar-apartamento-em-higienopolis,29059
+/o-que-e-penthouse,23037
+/apartamento-para-alugar-higienopolis/,0
+/comprar-apartamento-em-perdizes,15716
+/blog,13421
+/apartamento-para-alugar-higienopolis,12267
+/busca/,0
+/apartamento-de-alto-padrao-em-higienopolis/,0
+/comprar-apartamento-em-perdizes/,0
+/artacho-jurado-um-dos-simbolos-de-higienopolis/,0
+/contato/,0
+/casas-a-venda-no-pacaembu/,0
+/sobre/,0
+/busca,6818
+/arquitetos-da-decada-de-60-que-construiram-em-higienopolis/,0
+/colegio-sion-e-a-tradicao-em-higienopolis/,0
+/edificio-prudencia-avenida-higienopolis/,0
+/blog/,0
+/artacho-jurado-um-dos-simbolos-de-higienopolis,5291
+/conheca-a-historia-de-5-mulheres-que-dao-nome-as-ruas-de-higienopolis,5242
+/apartamento-de-alto-padrao-em-higienopolis,4624
+/hospital-samaritano-referencia-medica-em-higienopolis/,0
+/a-historia-do-edificio-domus/,0
+/conheca-a-historia-de-5-mulheres-que-dao-nome-as-ruas-de-higienopolis/,0
+/casas-a-venda-no-pacaembu,3689
+/05-projetos-da-arquitetura-moderna-brasileira/,0
+/apartamento-alto-padrao-perdizes/,0
+/tradicao-e-beleza-a-historia-do-colegio-rio-branco/,0
+/o-que-e-um-loft-conheca-a-versatilidade-desse-tipo-de-imovel,3127
+/o-conceito-de-loft/,0
+/edificio-prudencia-avenida-higienopolis,3006
+/cobertura-em-higienopolis/,0
+/edificios-memoraveis-em-higienopolis-com-a-assinatura-de-david-libeskind/,0
+/pretende-morar-em-higienopolis-saiba-o-que-fazer-nesse-bairro/,0
+/mapa-arquitetonico-dos-palacetes-e-mansoes-de-higienopolis-1890-1932,2449
+/edificios-memoraveis-em-higienopolis-com-a-assinatura-de-david-libeskind,2362
+/arquitetos-da-decada-de-60-que-construiram-em-higienopolis,2323
+/hospital-samaritano-referencia-medica-em-higienopolis,2214
+/cobertura-em-perdizes/,0
+/franz-heep-icone-da-arquitetura-paulistana,2164
+/apartamento-de-3-dormitorios-em-higienopolis/,0
+/centro-comercial-completo-dentro-de-higienopolis/,0
+/cobertura-em-higienopolis,2069
+/contato,1983
+/cobertura-em-perdizes,2013
+/edificio-lausanne-arte-fora-do-museu-na-avenida-higienopolis/,0
+/franz-heep-icone-da-arquitetura-paulistana/,0
+/apartamento-4-dormitorios-em-higienopolis/,0
+/casas-no-estilo-modernista-por-que-sao-tao-procuradas/,0
+/a-historia-do-edificio-domus,1804
+/vale-a-pena-morar-no-pacaembu-conheca-alguns-lugares-de-entretenimento/,0
+/05-projetos-da-arquitetura-moderna-brasileira,1556
+/apartamento-de-3-dormitorios-em-higienopolis,1553
+/edificio-apracs-arte-modernista-e-sofisticacao-na-avenida-higienopolis,1539
+/vilanova-artigas-o-grande-professor/,0
+/reforma-de-apartamento-transformacoes-surpreendentes/,0
+/apartamento-reformado/,0
+/edificio-louveira-e-a-paisagem-campestre-de-rebolo/,0
+/colegio-sion-e-a-tradicao-em-higienopolis,1261
+/apartamento-4-dormitorios-em-perdizes/,0
+/pacaembu-e-suas-obras-historicas/,0
+/praca-villaboim-higienopolis/,0
+/apartamento-reformado,1145
+/edificio-louveira-e-a-paisagem-campestre-de-rebolo,1106
+/apartamento-para-alugar-sao-paulo,1098
+/edificio-itamarati-arquitetura-modernista-e-o-charme-dos-apartamentos-antigos-em-higienopolis,1095
+/aluguel-apartamento-perdizes,1091
+/rino-levi-o-modernismo-em-higienopolis/,0
+/apartamento-alto-padrao-perdizes,961
+/coberturas-a-venda-em-sao-paulo/,0
+/edificio-lausanne-arte-fora-do-museu-na-avenida-higienopolis,827
+/edificio-lausanne-um-icone-da-arquitetura-modernista-na-avenida-higienopolis,825
+/o-toque-artistico-no-edificio-nobel/,0
+/apartamentos-de-alto-padrao-em-sao-paulo,807
+/imovel/147255/apartamento-2-quartos-bairro/venda,792
+/apartamentos-de-alto-padrao-dos-anos-60-e-70-sao-otimas-opcoes-em-higienopolis,783
+/apartamentos-de-alto-padrao-dos-anos-60-e-70-sao-otimas-opcoes-em-higienopolis/,0
+/sobre,694
+/imovel-em-higienopolis,724
+/praca-villaboim-higienopolis,724
+/apartamento-4-dormitorios-em-higienopolis,704
+/condominio-kumpera-edificios-antonio-e-victor,703
+/lucjan-korngold-a-classe-polonesa,617
+/apartamento-4-dormitorios-em-perdizes,595
+/como-morar-e-trabalhar-no-mesmo-imovel/,0
+/imovel/132590/apartamento-3-quartos-higienopolis/venda,555
+/descubra-quem-foram-os-homens-que-da%CC%83o-nome-as-ruas-principais-de-higienopolis/,0
+/imovel-em-higienopolis/,26
+/lucjan-korngold-a-classe-polonesa/,0
+/a-tendencia-do-retrofit-em-apartamentos-em-higienopolis/,0
+/imovel/132590/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/por-que-investir-em-uma-cobertura-em-perdizes/,0
+/apartamentos-de-alto-padrao-em-sao-paulo/,0
+/apartamentos-de-3-dormitorios-em-higienopolis-um-olhar-sobre-o-periodo-de-1968-a-1985/,0
+/o-toque-artistico-no-edificio-nobel,460
+/tendencias-de-luxo-na-arquitetura-e-no-design-de-interiores/,1
+/morar-em-sao-paulo-conheca-os-melhores-bairros/,0
+/comprar-apartamento-para-reformar-estrategias-para-valorizacao,443
+/tradicao-e-beleza-a-historia-do-colegio-rio-branco,443
+/apartamento-para-alugar-em-higienopolis,437
+/pretende-morar-em-higienopolis-saiba-o-que-fazer-nesse-bairro,421
+/imoveis-a-venda-em-pinheiros,412
+/comprar-apartamento-para-reformar-estrategias-para-valorizacao/,0
+/vilanova-artigas-o-grande-professor,402
+/victor-reif-da-bauhaus-a-higienopolis/,0
+/coberturas-a-venda-em-sao-paulo,334
+/tres-passos-fundamentais-para-um-investimento-seguro-em-imoveis/,2
+/conheca-as-principais-taxas-ao-comprar-um-imovel/,0
+/condominio-kumpera-edificios-antonio-e-victor/,0
+/victor-reif-da-bauhaus-a-higienopolis,303
+/apartamentos-em-higienopolis-historia-arquitetura-e-muita-qualidade-de-vida/,0
+/rino-levi-o-modernismo-em-higienopolis,297
+/as-coberturas-imponentes-de-higienopolis/,0
+/author/seo-rodolfo/page/2/,1
+/pacaembu-e-suas-obras-historicas,286
+/apartamento-a-venda-perdizes/,0
+/edificio-helenita/,0
+/o-que-e-um-loft-conheca-a-versatilidade-desse-tipo-de-imovel/,0
+/apartamento-de-luxo-em-sao-paulo-2/,2
+/apartamento-de-luxo-em-sao-paulo/,0
+/vale-a-pena-morar-no-pacaembu-conheca-alguns-lugares-de-entretenimento,184
+/imovel/148363/apartamento-3-quartos-bairro/venda,179
+/conhec%CC%A7a-6-tipos-de-apartamentos-e-descubra-qual-e-o-melhor-para-voce%CC%82/,143
+/casas-no-estilo-modernista-por-que-sao-tao-procuradas,162
+/edificio-helenita-jorge-zalszupin,155
+/imoveis-a-venda-em-pinheiros/,0
+/author/mello-imoveis/page/2/,0
+/dicas-para-um-projeto-funcional-de-cozinha/,0
+/imovel/147115/apartamento-3-quartos-bairro/venda,119
+/imovel/147255/apartamento-3-quartos-higienopolis/venda,116
+/morar-em-sao-paulo-conheca-os-melhores-bairros,117
+/busca?categoria=Casa,113
+/author/mello-imoveis/page/4/,0
+/apartamento-de-luxo-com-piscina/,0
+/busca?categoria=Apartamento,101
+/imoveis-a-venda-em-higienopolis-2,101
+/morar-em-higienopolis/,0
+/cobertura-higienopolis/,7
+/casa-alto-padrao-com-piscina/,0
+/apartamento-de-luxo-em-sao-paulo,81
+/aluguel-apartamento-pacaembu,78
+/imovel-em-perdizes/,4
+/como-morar-e-trabalhar-no-mesmo-imovel,70
+/iluminacao-em-apartamento-5-dicas-para-valorizar-seu-espaco/,0
+/apartamentos-de-3-dormitorios-em-higienopolis-um-olhar-sobre-o-periodo-de-1968-a-1985,68
+/author/mello-imoveis/page/3/,0
+/imovel/119045/apartamento-4-quartos-perdizes-sao-paulo/a-venda,0
+/imovel/141232/cobertura-3-quartos-higienopolis/venda,65
+/cobertura-pacaembu,64
+/author/mello-imoveis/,0
+/imoveis-a-venda-em-perdizes/,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-354m2-146574,0
+/imovel/141730/apartamento-4-quartos-higienopolis/venda,58
+/conheca-o-arquiteto-jorge-zalszupin-design-moderno-brasileiro,55
+/anunciar,54
+/morar-em-higienopolis,53
+/a-tendencia-do-retrofit-em-apartamentos-em-higienopolis,52
+/imovel/144077/apartamento-3-quartos-higienopolis/venda,51
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-220m2-137797,0
+/centro-comercial-completo-dentro-de-higienopolis,48
+/imovel/141514/apartamento-3-quartos-higienopolis/venda,48
+/tendencias-de-luxo-na-arquitetura-e-no-design-de-interiores-2/,0
+/trabalhe-conosco,47
+/descubra-quem-foram-os-homens-que-dao-nome-as-ruas-principais-de-higienopolis,44
+/aluguel-apartamento-pacaembu/,0
+/imoveis-a-venda-em-perdizes,43
+/imovel/141619/apartamento-3-quartos-higienopolis-sao-paulo/aluguel/,0
+/encontre-o-imovel-ideal-em-perdizes/,0
+/apartamentos-em-higienopolis-historia-arquitetura-e-muita-qualidade-de-vida,37
+/como-e-a-area-gourmet-veja-inspiracoes-para-deixa-la-mais-bonita/,0
+/busca?categoria=Casa+comercial,36
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-160m2-132590,0
+/imovel/111041/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/apartamento-a-venda-pinheiros/,3
+/apartamento-a-venda-higienopolis-2,31
+/apartamento-a-venda-perdizes,31
+/busca?categoria=Cobertura,31
+/imovel/141559/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-212m2-144992,0
+/imovel/150159/apartamento-3-quartos-bairro/venda,30
+/corretor-de-imoveis-de-luxo,29
+/imovel/123261/casa-4-quartos-pacaembu-sao-paulo/a-venda,0
+/anuncie-seu-imovel,28
+/casa-alto-padrao-com-piscina,28
+/anuncie,0
+/design-de-interiores-para-apartamentos-inspiracoes-para-o-verao/,0
+/imovel/141690/apartamento-4-quartos-higienopolis/venda,26
+/politica-privacidade,0
+/avaliacao-imobiliaria-como-saber-o-preco-justo-do-seu-imovel-em-sao-paulo,25
+/imovel-de-luxo,25
+/imoveis-alto-padrao,24
+/pioneirismo-do-mackenzie-na-educacao-e-arquitetura/,0
+/imovel/146606/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-144130,0
+/cobertura-perdizes,22
+/apartamento-3-quartos-alto-padrao,21
+/blog?categoria=Cotidiano,21
+/imoveis-a-venda-em-higienopolis,21
+/imovel/106502/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/147020/apartamento-3-quartos-higienopolis/venda,21
+/imovel/141297/apartamento-4-quartos-higienopolis/venda,20
+/imovel/cobertura-perdizes-sao-paulo-sp-3-quartos-310m2-141546,0
+/apartamento-de-luxo-com-piscina,19
+/imovel/115010/casa-3-quartos-pacaembu-sao-paulo/a-venda,2
+/imovel/137797/apartamento-3-quartos-jardins-sao-paulo/a-venda/,0
+/imovel/141232/cobertura-3-quartos-higienopolis-sao-paulo/venda?imprimir=141232,0
+/imovel/146604/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/149179/cobertura-4-quartos-bairro/venda,19
+/apartamento-3-quartos-alto-padrao/,0
+/apartamento-a-venda-pinheiros,18
+/blog/Arquitetura/pacaembu-e-suas-obras-historicas,18
+/imovel/148841/casa-3-quartos-pacaembu/aluguel/,0
+/reformar-um-imovel-ou-comprar-um-reformado-qual-vale-mais-a-pena,18
+/as-coberturas-imponentes-de-higienopolis,17
+/corretor-de-imoveis-de-luxo/,0
+/imovel/132590/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/139921/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146865/apartamento-4-quartos-higienopolis/venda,0
+/imovel/149510/apartamento-1-quartos-bairro/aluguel,17
+/aluguel-apartamento-higienopolis,16
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-159m2-137968,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-475m2-140150,0
+/imobiliaria-de-alto-padrao,15
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/143955/apartamento-3-quartos-higienopolis/venda,15
+/imovel/147081/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148336/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-136990,0
+/imovel/casa-4-quartos-500m2-148072,0
+/reformar-um-imovel-ou-comprar-um-reformado-qual-vale-mais-a-pena/,0
+/5-vantagens-de-morar-em-um-apartamento-com-quatro-quartos-em-higienopolis,14
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-144129,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-126.09m2-143257,0
+/blog/page/2/,0
+/busca/?finalidade=Venda&codigo=145834&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=codigo&pagina=1,2
+/imovel/106132/cobertura-7-quartos-higienopolis/venda,13
+/imovel/148363/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149365/apartamento-3-quartos-bairro/venda,13
+/apartamento-alto-padrao-com-suite,12
+/cobertura-pacaembu/,0
+/imovel/137273/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/141270/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/146825/apartamento-2-quartos-higienopolis/a-venda,0
+/imovel/146919/apartamento-1-quartos-bairro/venda,12
+/imovel/83159/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/sao-paulo-sob-um-novo-angulo-descubra-as-vantagens-de-comprar-uma-cobertura-em-sao-paulo/,2
+/?cache=processar,11
+/apartamento-para-alugar-sao-paulo/,0
+/imovel/107422/cobertura-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/149316/apartamento-3-quartos-bairro/venda,11
+/imovel/149360/apartamento-3-quartos-bairro/venda,11
+/imovel/150266/apartamento-3-quartos-bairro/venda,11
+/imovel/93626/comercial-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/99250/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/apartamento-2-quartos-100m2-146825,0
+/logomello-white.webp,11
+/politica-de-privacidade/,0
+/imovel/146031/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/148667/cobertura-4-quartos-bairro/venda,10
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-199m2-146265,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-1000m2-123261,0
+/anuncie-seu-imovel/,0
+/conheca-as-principais-taxas-ao-comprar-um-imovel,9
+/imoveis/144296/,0
+/imovel/111041/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/136275/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/136990/apartamento-4-quartos-higienopolis/venda,9
+/imovel/137968/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/141730/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/145263/apartamento-3-quartos-higienopolis/aluguel,9
+/imovel/147765/apartamento-4-quartos-bairro/venda,9
+/imovel/149824/apartamento-3-quartos-higienopolis/venda,9
+/imovel/apartamento-4-quartos-419m2-148479,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-240m2-140651,0
+/conheca-6-tipos-de-apartamentos-e-descubra-qual-e-o-melhor-para-voce,8
+/imoveis/102771/,3
+/imoveis/93625/,0
+/imovel/131989/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/144129/apartamento-4-quartos-higienopolis/venda,8
+/imovel/147013/apartamento-3-quartos-bairro/aluguel,8
+/imovel/148667/cobertura-4-quartos-higienopolis/venda,8
+/imovel/148861/apartamento-4-quartos-bairro/venda,8
+/imovel/149589/apartamento-3-quartos-higienopolis/aluguel,8
+/imovel/149984/apartamento-3-quartos-bairro/venda,8
+/imovel/150027/apartamento-3-quartos-bairro/venda,8
+/imovel/150053/apartamento-4-quartos-bairro/venda,8
+/imovel/150145/apartamento-3-quartos-bairro/aluguel,8
+/imovel/apartamento-3-quartos-205m2-148175,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-170m2-141594,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-228m2-145842,0
+/o-conceito-de-loft,8
+/apartamento-de-3-dormitorios-em-higienopolis//?pagina=24,7
+/apartamento-de-luxo-pequeno,7
+/author/mello-imoveis/page/5/,0
+/empreendimento,7
+/imovel/121444/cobertura-4-quartos-perdizes/venda,7
+/imovel/129959/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/132788/casa-5-quartos-pacaembu/venda,7
+/imovel/135648/casa-4-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/137797/apartamento-3-quartos-jardins-sao-paulo/venda,0
+/imovel/140191/apartamento-4-quartos-higienopolis/venda,7
+/imovel/140248/apartamento-3-quartos-higienopolis/venda,7
+/imovel/141433/apartamento-4-quartos-higienopolis/venda,7
+/imovel/145166/cobertura-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145836/apartamento-4-quartos-higienopolis/venda,7
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/147037/apartamento-4-quartos-higienopolis/a-venda/,0
+/imovel/147938/apartamento-3-quartos-bairro/venda,7
+/imovel/148182/apartamento-2-quartos-bairro/venda,7
+/imovel/148336/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148336/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148363/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/148993/apartamento-2-quartos-bairro/venda,7
+/imovel/149002/apartamento-4-quartos-higienopolis/venda,0
+/imovel/149424/apartamento-4-quartos-bairro/venda,7
+/imovel/149601/apartamento-3-quartos-bairro/venda,7
+/imovel/149732/apartamento-2-quartos-bairro/venda,7
+/imovel/150122/apartamento-3-quartos-bairro/venda,7
+/imovel/150159/apartamento-3-quartos-higienopolis/venda,7
+/imovel/apartamento-3-quartos-181m2-147599,0
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-826m2-128805,0
+/imovel/comercial-higienopolis-sao-paulo-sp-40m2-144762,0
+/por-que-investir-em-uma-cobertura-em-perdizes,7
+/?s={search_term_string},0
+/apartamento-a-venda-higienopolis,6
+/busca//?pagina=1,6
+/casa-de-alto-padrao-em-condominio-fechado/,0
+/casas-alto-padrao-em-sao-paulo,6
+/como-e-a-area-gourmet-veja-inspiracoes-para-deixa-la-mais-bonita,6
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/123261/casa-4-quartos-pacaembu/venda,6
+/imovel/125181/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/128939/casa-3-quartos-pacaembu-sao-paulo/a-venda/,1
+/imovel/136274/comercial-higienopolis-sao-paulo/aluguel?imprimir=136274,0
+/imovel/138645/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/144992/apartamento-3-quartos-consolacao-sao-paulo/venda/,0
+/imovel/145962/apartamento-3-quartos-higienopolis/venda,6
+/imovel/146221/cobertura-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146472/apartamento-3-quartos-higienopolis/venda,6
+/imovel/147113/apartamento-3-quartos-higienopolis/venda,6
+/imovel/147115/apartamento-3-quartos-higienopolis/venda,6
+/imovel/147116/apartamento-3-quartos-bairro/venda,6
+/imovel/147670/cobertura-4-quartos-bairro/venda,6
+/imovel/147944/apartamento-3-quartos-bairro/venda,6
+/imovel/148371/apartamento-3-quartos-bairro/venda,6
+/imovel/148392/cobertura-3-quartos-higienopolis/venda,6
+/imovel/148461/apartamento-3-quartos-bairro/venda,6
+/imovel/148507/apartamento-3-quartos-bairro/venda,6
+/imovel/148841/casa-3-quartos-bairro/aluguel,6
+/imovel/149148/casa-4-quartos-bairro/venda,6
+/imovel/149177/apartamento-3-quartos-bairro/venda,6
+/imovel/149333/casa-comercial-pacaembu/venda,6
+/imovel/149747/apartamento-3-quartos-bairro/venda,6
+/imovel/149754/apartamento-4-quartos-higienopolis/venda,6
+/imovel/149982/apartamento-3-quartos-bairro/venda,6
+/imovel/150263/apartamento-3-quartos-bairro/aluguel,6
+/imovel/19731/cobertura-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/89521/apartamento-4-quartos-higienopolis/aluguel,6
+/imovel/97763/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,0
+/imovel/apartamento-2-quartos-148m2-146966,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-145m2-145398,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-230m2-144076,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-170m2-133672,0
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-1000m2-132788,0
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-900m2-126761,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-598m2-125440,0
+/reforma-de-apartamento-transformacoes-surpreendentes,6
+/apartamento-a-venda-higienopolis/,0
+/apartamento-para-alugar-perdizes/,0
+/casas-de-alto-padrao-em-sao-paulo/,0
+/cobertura-perdizes/,0
+/imovel/107422/cobertura-4-quartos-perdizes/venda,5
+/imovel/119680/apartamento-4-quartos-higienopolis/venda,5
+/imovel/129263/casa-3-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/venda,3
+/imovel/139465/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/140191/apartamento-4-quartos-higienopolis-sao-paulo/venda,5
+/imovel/140194/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/141619/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/141684/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/141923/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/143151/apartamento-3-quartos-higienopolis/venda,5
+/imovel/144918/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,0
+/imovel/145632/apartamento-3-quartos-higienopolis/venda,5
+/imovel/145842/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,2
+/imovel/145907/apartamento-3-quartos-higienopolis/venda,5
+/imovel/146268/apartamento-5-quartos-higienopolis/venda,5
+/imovel/146425/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146469/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146606/apartamento-4-quartos-perdizes-sao-paulo/venda/,0
+/imovel/146606/apartamento-4-quartos-perdizes/venda,5
+/imovel/146755/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/146896/apartamento-4-quartos-bairro/venda,5
+/imovel/146903/apartamento-4-quartos-bairro/venda,5
+/imovel/147205/casa-3-quartos-higienopolis/a-venda,0
+/imovel/147747/apartamento-4-quartos-bairro/venda,5
+/imovel/148182/apartamento-2-quartos-higienopolis/venda,5
+/imovel/148864/apartamento-3-quartos-higienopolis/venda,5
+/imovel/148973/casa-4-quartos-bairro/venda,5
+/imovel/149171/apartamento-2-quartos-bairro/venda,5
+/imovel/149888/apartamento-4-quartos-bairro/venda,5
+/imovel/149948/apartamento-3-quartos-bairro/aluguel,5
+/imovel/150032/apartamento-3-quartos-bela-vista/venda,5
+/imovel/150242/apartamento-3-quartos-bairro/aluguel,5
+/imovel/150284/apartamento-3-quartos-bairro/venda,5
+/imovel/apartamento-3-quartos-210m2-147133,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-130m2-145632,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-350m2-141433,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-145240,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-699m2-141684,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-141450,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-240m2-122711,0
+/imovel/comercial-higienopolis-sao-paulo-sp-58m2-144903,0
+/apartamento-a-venda-pacaembu/,0
+/apartamento-para-alugar-pinheiros/,0
+/casas-de-alto-padrao-em-sao-paulo,4
+/dicas-para-um-projeto-funcional-de-cozinha,4
+/imoveis/134658/,0
+/imovel/106132/cobertura-7-quartos-higienopolis-sao-paulo/venda/,4
+/imovel/112644/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/120881/apartamento-4-quartos-jardins-sao-paulo/a-venda/,0
+/imovel/121639/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/125982/cobertura-3-quartos-perdizes/venda,4
+/imovel/128805/casa-5-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/132049/apartamento-4-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/136275/apartamento-3-quartos-higienopolis/venda,4
+/imovel/136451/apartamento-3-quartos-perdizes/aluguel,4
+/imovel/137749/comercial-jardins-sao-paulo/aluguel,0
+/imovel/138645/apartamento-4-quartos-higienopolis/venda,4
+/imovel/140651/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/140651/apartamento-3-quartos-higienopolis/venda,4
+/imovel/141431/apartamento-4-quartos-higienopolis/venda,4
+/imovel/141437/apartamento-4-quartos-higienopolis/venda,4
+/imovel/141515/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/141684/apartamento-4-quartos-higienopolis/venda,4
+/imovel/143650/apartamento-3-quartos-higienopolis-sao-paulo/venda/,4
+/imovel/144079/apartamento-4-quartos-higienopolis/venda,4
+/imovel/144859/cobertura-3-quartos-higienopolis/venda,4
+/imovel/145211/apartamento-3-quartos-higienopolis/venda,4
+/imovel/145544/cobertura-2-quartos-higienopolis/venda,4
+/imovel/145566/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/146237/apartamento-4-quartos-higienopolis-sao-paulo/venda/,4
+/imovel/146832/apartamento-3-quartos-higienopolis/aluguel/,0
+/imovel/147178/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/147300/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/147758/cobertura-3-quartos-higienopolis/a-venda/,0
+/imovel/147765/apartamento-4-quartos-higienopolis/venda/,0
+/imovel/148034/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/148227/apartamento-4-quartos-bairro/venda,4
+/imovel/148715/apartamento-4-quartos-bairro/venda,4
+/imovel/148752/apartamento-3-quartos-bairro/venda,4
+/imovel/149447/apartamento-2-quartos-higienopolis/venda,4
+/imovel/149683/apartamento-3-quartos-higienopolis/venda,4
+/imovel/149728/apartamento-3-quartos-bairro/venda,4
+/imovel/149732/apartamento-2-quartos-higienopolis/venda,4
+/imovel/149787/apartamento-3-quartos-higienopolis/venda,4
+/imovel/149902/apartamento-3-quartos-higienopolis/venda,4
+/imovel/149914/apartamento-3-quartos-bairro/venda,4
+/imovel/149965/cobertura-2-quartos-bairro/venda,4
+/imovel/149966/apartamento-2-quartos-higienopolis/venda,4
+/imovel/150075/apartamento-3-quartos-higienopolis/venda,4
+/imovel/150138/apartamento-4-quartos-higienopolis/aluguel,4
+/imovel/150160/apartamento-3-quartos-bairro/venda,4
+/imovel/150176/apartamento-3-quartos-bairro/venda,4
+/imovel/apartamento-3-quartos-140m2-148623,0
+/imovel/apartamento-3-quartos-163m2-148777,0
+/imovel/apartamento-4-quartos-438m2-148385,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-2-quartos-108m2-138732,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-304m2-141437,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-5-quartos-538m2-146268,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-251m2-125386,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-230m2-127966,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-274m2-120881,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-184m2-146105,0
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-307m2-136561,0
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-320m2-146210,0
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-660m2-130947,0
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-800m2-129332,0
+/imovel/cobertura-higienopolis-3-quartos-250m2-146793,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-376m2-139576,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-400m2-103013,0
+/imovel/comercial-higienopolis-sao-paulo-sp-64m2-133930,0
+/pagina-teste-segundo-semestre-mello-imoveis/,0
+/politica-de-privacidade,4
+/aluguel-apartamento-perdizes/,0
+/apartamento-a-venda-pacaembu,3
+/apartamento-alto-padrao-pinheiros,3
+/apartamento-de-luxo-em-sao-paulo-2,3
+/apartamento-de-luxo-pequeno/,0
+/blog/page/3/?cat=im%C3%B3veis,0
+/category/arquitetura/page/2/,0
+/coberturas-a-venda-em-sao-paulo//?pagina=3,3
+/comprar-apartamento-de-luxo,3
+/condominio-alto-padrao,3
+/domus,3
+/imobiliaria-de-alto-padrao/,0
+/imovel/108507/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,3
+/imovel/131546/casa-4-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/132851/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/136984/apartamento-3-quartos-higienopolis/venda,3
+/imovel/141270/apartamento-3-quartos-higienopolis-sao-paulo/venda/,3
+/imovel/141357/casa-comercial-0-quartos-higienopolis/aluguel,3
+/imovel/141431/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/141546/cobertura-3-quartos-perdizes/venda,3
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/141885/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/141913/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,0
+/imovel/142606/apartamento-4-quartos-higienopolis/venda,3
+/imovel/143175/apartamento-2-quartos-higienopolis/venda,3
+/imovel/144076/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/144135/apartamento-5-quartos-higienopolis/venda,3
+/imovel/145026/cobertura-4-quartos-higienopolis-sao-paulo/venda/,3
+/imovel/145150/apartamento-4-quartos-higienopolis/venda,3
+/imovel/145262/apartamento-3-quartos-higienopolis/venda,3
+/imovel/145265/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/145856/casa-3-quartos-perdizes/venda,3
+/imovel/145907/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/146237/apartamento-4-quartos-higienopolis/venda,3
+/imovel/146431/cobertura-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146509/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146558/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146793/cobertura-3-quartos-higienopolis/a-venda,0
+/imovel/146803/apartamento-4-quartos-bairro/aluguel,3
+/imovel/147148/apartamento-3-quartos-higienopolis/venda,2
+/imovel/147162/comercial-0-quartos-bairro/venda,3
+/imovel/147229/apartamento-3-quartos-bairro/venda,3
+/imovel/147503/apartamento-2-quartos-higienopolis/venda,2
+/imovel/147591/apartamento-2-quartos-higienopolis/venda,0
+/imovel/147614/apartamento-3-quartos-higienopolis/aluguel/,0
+/imovel/147731/apartamento-7-quartos-higienopolis/a-venda,0
+/imovel/148073/apartamento-3-quartos-higienopolis/venda,3
+/imovel/148302/apartamento-3-quartos-bairro/venda,3
+/imovel/148382/apartamento-4-quartos-higienopolis/venda,0
+/imovel/148621/apartamento-3-quartos-bairro/venda,3
+/imovel/148838/apartamento-3-quartos-bairro/venda,3
+/imovel/148863/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/149357/apartamento-3-quartos-higienopolis/aluguel,3
+/imovel/150058/apartamento-3-quartos-higienopolis/venda,3
+/imovel/150101/apartamento-1-quartos-bairro/aluguel,3
+/imovel/150218/apartamento-3-quartos-bairro/venda,3
+/imovel/150263/apartamento-3-quartos-higienopolis/aluguel,3
+/imovel/89521/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/apartamento-2-quartos-95m2-147197,0
+/imovel/apartamento-3-quartos-110m2-148073,0
+/imovel/apartamento-4-quartos-166m2-147687,0
+/imovel/apartamento-higienopolis-2-quartos-92m2-148632,0
+/imovel/apartamento-higienopolis-3-quartos-240m2-147751,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-2-quartos-130m2-144899,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-230m2-144469,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-240m2-136784,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-244m2-132400,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-370m2-146237,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-180m2-132583,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-250m2-137923,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-260m2-120277,0
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-367m2-137924,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-158m2-141365,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-234m2-119045,0
+/imovel/cobertura-3-quartos-376m2-147040,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-350m2-134307,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-700m2-140519,0
+/imovel/cobertura-perdizes-sao-paulo-sp-4-quartos-420m2-107422,0
+/pagina-teste-segundo-semestre-mello-imoveis,3
+/apartamento-a-venda-higienopolis-2/,1
+/apartamento-de-3-dormitorios-em-higienopolis?pagina=3,2
+/apartamento-para-alugar-pacaembu,2
+/apartamento-reformado//?pagina=20,2
+/black-friday,2
+/blog/Cotidiano/a-historia-do-edificio-domus,2
+/blog/page/2/?categoria=Cotidiano,2
+/blog/page/3/,0
+/blog/servic3a7os/centro-comercial-completo-dentro-de-higienopolis,2
+/busca/?md_finalidade=Aluguel&finalidade=Aluguel&codigo=141913&tipo%5B0%5D=&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=&listagem=lista,0
+/busca/?pagina=2,2
+/category/cotidiano/,0
+/cobertura-em-pinheiros/,0
+/cobertura-higienopolis,2
+/encontre-o-imovel-ideal-em-perdizes,2
+/imoveis-a-venda-em-higienopolis-2/,0
+/imoveis/125463/,0
+/imoveis/144772/,0
+/imovel/100940/apartamento-1-quarto-higienopolis-sao-paulo/venda,2
+/imovel/108507/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/112644/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/venda/,2
+/imovel/120625/apartamento-3-quartos-higienopolis/venda,2
+/imovel/125181/apartamento-3-quartos-higienopolis-sao-paulo/venda?imprimir=125181,0
+/imovel/128597/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/129827/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/129981/casa-4-quartos-pacaembu-sao-paulo/venda/,2
+/imovel/130897/casa-4-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/132041/apartamento-3-quartos-perdizes/venda,2
+/imovel/133930/comercial-higienopolis-sao-paulo/a-venda,0
+/imovel/134851/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/135979/apartamento-4-quartos-higienopolis-sao-paulo/venda,2
+/imovel/136804/apartamento-4-quartos-higienopolis/venda,2
+/imovel/138732/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/139576/cobertura-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/140150/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/140968/cobertura-3-quartos-perdizes/venda,2
+/imovel/141365/apartamento-4-quartos-perdizes-sao-paulo/venda,0
+/imovel/141437/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/141594/apartamento-3-quartos-higienopolis/venda,2
+/imovel/142000/casa-3-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/142570/cobertura-5-quartos-higienopolis-sao-paulo/venda,2
+/imovel/142737/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,0
+/imovel/143074/apartamento-4-quartos-higienopolis/venda,2
+/imovel/143151/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/143401/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/143451/apartamento-4-quartos-perdizes-sao-paulo/venda,0
+/imovel/143650/apartamento-3-quartos-higienopolis-sao-paulo/venda,2
+/imovel/143930/cobertura-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/143945/apartamento-3-quartos-higienopolis/venda,2
+/imovel/144381/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/144772/casa-4-quartos-pacaembu-sao-paulo/venda/,0
+/imovel/144796/apartamento-4-quartos-higienopolis/venda,2
+/imovel/144882/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/144969/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/144992/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/145210/apartamento-3-quartos-higienopolis/aluguel,2
+/imovel/145462/casa-3-quartos-perdizes/venda,2
+/imovel/145539/apartamento-5-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/145600/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/145745/cobertura-4-quartos-higienopolis/venda,2
+/imovel/145834/apartamento-3-quartos-higienopolis/venda,2
+/imovel/145835/apartamento-4-quartos-higienopolis/aluguel,2
+/imovel/145865/comercial-0-quartos-higienopolis/aluguel,2
+/imovel/145907/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/146256/apartamento-3-quartos-higienopolis/venda,2
+/imovel/146259/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/146335/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146472/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/146531/apartamento-3-quartos-higienopolis/venda,2
+/imovel/146574/cobertura-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/146605/cobertura-5-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/146771/cobertura-4-quartos-higienopolis/a-venda/,0
+/imovel/146812/apartamento-1-quarto-higienopolis/aluguel,0
+/imovel/146913/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/146919/apartamento-1-quarto-higienopolis/venda,2
+/imovel/147041/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/147048/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/147104/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147178/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/147348/apartamento-4-quartos-higienopolis/venda,2
+/imovel/147413/apartamento-43-quartos-higienopolis/a-venda/,0
+/imovel/147554/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/147624/cobertura-4-quartos-bairro/venda,2
+/imovel/147693/apartamento-3-quartos-bairro/venda,2
+/imovel/147719/apartamento-2-quartos-higienopolis/venda,2
+/imovel/147747/apartamento-4-quartos-higienopolis/a-venda/,0
+/imovel/147765/apartamento-4-quartos-higienopolis/venda,2
+/imovel/147835/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/147836/cobertura-3-quartos-higienopolis/venda,1
+/imovel/147944/apartamento-3-quartos-perdizes/venda,1
+/imovel/147944/apartamento-3-quartos-perdizes/venda/,0
+/imovel/148034/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148087/apartamento-3-quartos-higienopolis/aluguel/,0
+/imovel/148175/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148184/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148185/apartamento-4-quartos-higienopolis/a-venda,0
+/imovel/148212/apartamento-2-quartos-higienopolis/a-venda,0
+/imovel/148371/apartamento-3-quartos-higienopolis/venda,2
+/imovel/148371/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/148479/apartamento-4-quartos-higienopolis/aluguel/,0
+/imovel/148598/apartamento-3-quartos-bairro/venda,2
+/imovel/148598/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148598/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/148599/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148602/apartamento-2-quartos-higienopolis/aluguel,0
+/imovel/148605/apartamento-2-quartos-bairro/aluguel,2
+/imovel/148611/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/148706/apartamento-3-quartos-bairro/venda,2
+/imovel/148756/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/148792/apartamento-2-quartos-higienopolis/venda/,0
+/imovel/148861/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148863/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148975/cobertura-2-quartos-bairro/venda,2
+/imovel/149002/apartamento-4-quartos-bairro/venda,2
+/imovel/149005/apartamento-3-quartos-higienopolis/aluguel,2
+/imovel/149093/apartamento-4-quartos-higienopolis/venda,2
+/imovel/149110/apartamento-3-quartos-bairro/venda,2
+/imovel/149112/apartamento-2-quartos-higienopolis/venda/,2
+/imovel/149241/apartamento-3-quartos-bairro/venda,2
+/imovel/149241/apartamento-3-quartos-higienopolis/venda,2
+/imovel/149308/apartamento-3-quartos-bairro/venda,2
+/imovel/149312/apartamento-4-quartos-bairro/venda,2
+/imovel/149347/casa-comercial-0-quartos-bairro/venda,2
+/imovel/149442/apartamento-3-quartos-bairro/venda,2
+/imovel/149580/apartamento-3-quartos-bairro/venda,2
+/imovel/149734/apartamento-4-quartos-bairro/venda,2
+/imovel/149754/apartamento-4-quartos-bairro/venda,2
+/imovel/149760/apartamento-2-quartos-higienopolis/aluguel,2
+/imovel/149790/apartamento-2-quartos-higienopolis/venda,2
+/imovel/149849/apartamento-3-quartos-higienopolis/venda,2
+/imovel/149901/apartamento-2-quartos-bairro/aluguel,2
+/imovel/149909/apartamento-1-quartos-bairro/aluguel,2
+/imovel/149922/apartamento-3-quartos-higienopolis/venda,2
+/imovel/149969/cobertura-2-quartos-bairro/venda,2
+/imovel/150023/cobertura-4-quartos-higienopolis/venda/,2
+/imovel/150254/apartamento-3-quartos-perdizes/venda,2
+/imovel/150304/apartamento-4-quartos-bairro/venda,2
+/imovel/99662/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/apartamento-3-quartos-107m2-146755,0
+/imovel/apartamento-3-quartos-153.52m2-147020,0
+/imovel/apartamento-3-quartos-170m2-147944,0
+/imovel/apartamento-4-quartos-234m2-148426,0
+/imovel/apartamento-4-quartos-308m2-148112,0
+/imovel/apartamento-higienopolis-3-quartos-122.8m2-148596,0
+/imovel/apartamento-higienopolis-3-quartos-137m2-148087,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-136m2-144381,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-145m2-141270,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-280m2-125181,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-292.13m2-141924,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-320m2-144077,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-334m2-143402,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-350m2-82850,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-5-quartos-370m2-144135,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-165.3m2-135035,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-215m2-132041,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-225m2-143451,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-240m2-132701,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-307m2-146220,0
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-350m2-129263,0
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-400m2-141207,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-306m2-135648,0
+/imovel/cobertura-higienopolis-3-quartos-217m2-147734,0
+/imovel/comercial-higienopolis-sao-paulo-sp-142933,0
+/imovel/comercial-higienopolis-sao-paulo-sp-160m2-144748,0
+/modernismo-glamour-e-experiencia-residencial-em-higienopolis,2
+/o-charme-do-loft-um-estilo-que-une-historia-e-modernidade,2
+/pioneirismo-do-mackenzie-na-educacao-e-arquitetura,2
+/tendencias-de-luxo-no-design-de-interiores-dicas-mello-imoveis,2
+/vale-a-pena-investir-em-um-imovel-com-4-dormitorios-em-perdizes,2
+/5-vantagens-de-morar-em-um-apartamento-com-quatro-quartos-em-higienopolis/,0
+/APARTAMENTO-A-VENDA-EM-HIGIENOPOLIS.jpg-1024x683.webp,1
+/aluguel-apartamento-higienopolis/,0
+/apartamento-alto-padrao-com-suite/?pagina=7,1
+/apartamento-alto-padrao-pinheiros/,0
+/apartamento-para-alugar-em-higienopolis/,0
+/apartamento-para-alugar-pacaembu/,0
+/apartamentos-de-luxo,1
+/apartamentos-de-luxo/,0
+/apartamentos-venda,1
+/blog/page/4/,0
+/blog/page/5/,0
+/blog/page/5/?cat=Sem+categoria,1
+/blog/page/5/?cat=dicas+para+comprar+casa,1
+/busca/?finalidade=Venda&codigo=143401&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=codigo,0
+/busca?Anoscinquentasessenta=Sim,1
+/casa-alto-padrao-em-condominio,1
+/casa-alto-padrao-em-condominio/,0
+/casas-alto-padrao-em-sao-paulo/,0
+/category/arquitetura/,0
+/cobertura-em-pinheiros,1
+/imoveis/129384/,0
+/imoveis/143278/,0
+/imoveis/145544/,1
+/imovel-de-luxo/,0
+/imovel-em-perdizes,1
+/imovel/102695/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/103112/cobertura-4-quartos-perdizes-sao-paulo/a-venda,0
+/imovel/106132/cobertura-7-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/106502/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/113106/casa-4-quartos-pacaembu-sao-paulo/a-venda,0
+/imovel/114010/apartamento-4-quartos-perdizes/venda,1
+/imovel/120843/apartamento-4-quartos-higienopolis-sao-paulo?imprimir=120843,0
+/imovel/121202/apartamento-4-quartos-jardins-sao-paulo/a-venda/,0
+/imovel/121202/apartamento-4-quartos-jardins-sao-paulo/venda,0
+/imovel/124834/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/125115/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/125982/cobertura-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/128802/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/129332/casa-5-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/130208/apartamento-3-quartos-perdizes-sao-paulo/a-venda,0
+/imovel/130208/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/venda,1
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/venda/,0
+/imovel/132583/apartamento-4-quartos-jardins-sao-paulo/a-venda/,0
+/imovel/132699/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/132701/apartamento-4-quartos-perdizes/venda,1
+/imovel/132792/apartamento-4-quartos-perdizes/venda,1
+/imovel/132851/apartamento-4-quartos-higienopolis/venda,1
+/imovel/133930/comercial-higienopolis-sao-paulo/venda,0
+/imovel/136275/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/136308/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/venda?imprimir=136367,0
+/imovel/136561/casa-3-quartos-pacaembu-sao-paulo/venda/,0
+/imovel/136803/apartamento-4-quartos-higienopolis/venda,1
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/137446/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/137446/apartamento-4-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/137923/apartamento-4-quartos-jardins-sao-paulo/a-venda/,1
+/imovel/137963/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/139576/cobertura-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/139946/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/140191/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/140334/apartamento-3-quartos-perdizes-sao-paulo/a-venda,0
+/imovel/140610/apartamento-4-quartos-higienopolis/venda,1
+/imovel/140874/apartamento-3-quartos-higienopolis-sao-paulo/aluguel/,0
+/imovel/140968/cobertura-3-quartos-perdizes-sao-paulo/a-venda,0
+/imovel/141297/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/141352/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/141365/apartamento-4-quartos-perdizes-sao-paulo/venda?imprimir=141365,0
+/imovel/141514/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/141515/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/141515/apartamento-3-quartos-higienopolis/venda,1
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/141636/casa-4-quartos-pacaembu/venda,1
+/imovel/141637/casa-4-quartos-pacaembu-sao-paulo/aluguel/,0
+/imovel/141684/apartamento-4-quartos-higienopolis-sao-paulo/venda,1
+/imovel/141730/apartamento-4-quartos-higienopolis-sao-paulo/venda,1
+/imovel/141921/apartamento-4-quartos-higienopolis/venda,1
+/imovel/141924/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/141924/apartamento-4-quartos-higienopolis/venda,1
+/imovel/142005/apartamento-4-quartos-perdizes-sao-paulo/venda?imprimir=142005,0
+/imovel/142415/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/142570/cobertura-5-quartos-higienopolis/venda,1
+/imovel/142582/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/142582/apartamento-3-quartos-perdizes/venda,1
+/imovel/142751/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/143057/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/143151/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/143250/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/143347/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/143349/apartamento-3-quartos-higienopolis/venda,1
+/imovel/143791/apartamento-3-quartos-higienopolis/venda,1
+/imovel/144065/cobertura-4-quartos-higienopolis/venda,1
+/imovel/144130/apartamento-4-quartos-higienopolis/aluguel,1
+/imovel/144271/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/144320/apartamento-4-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/144333/apartamento-3-quartos-higienopolis/venda,1
+/imovel/144378/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/144469/apartamento-4-quartos-higienopolis/venda,1
+/imovel/144748/comercial-higienopolis-sao-paulo/a-venda/,1
+/imovel/144873/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/144882/apartamento-3-quartos-perdizes/venda,1
+/imovel/144916/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/144992/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145086/apartamento-4-quartos-higienopolis/venda,1
+/imovel/145103/cobertura-5-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145142/cobertura-5-quartos-higienopolis-sao-paulo/aluguel,1
+/imovel/145196/apartamento-4-quartos-perdizes/venda,1
+/imovel/145198/apartamento-3-quartos-higienopolis/venda,1
+/imovel/145201/apartamento-3-quartos-higienopolis/venda,1
+/imovel/145210/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/145447/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/145544/cobertura-2-quartos-higienopolis-sao-paulo/venda,1
+/imovel/145811/apartamento-1-quartos-jardins/venda,1
+/imovel/145834/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145836/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145856/casa-3-quartos-perdizes-sao-paulo/a-venda/,0
+/imovel/145865/comercial-higienopolis-sao-paulo/aluguel/,0
+/imovel/146083/apartamento-4-quartos-higienopolis/venda,1
+/imovel/146196/apartamento-2-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/146210/casa-3-quartos-pacaembu-sao-paulo/a-venda/,0
+/imovel/146259/apartamento-3-quartos-perdizes/venda,1
+/imovel/146266/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/146336/apartamento-1-quarto-higienopolis-sao-paulo/a-venda,0
+/imovel/146425/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/146472/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/146509/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/146639/casa-3-quartos-higienopolis/a-venda,0
+/imovel/146751/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/146896/apartamento-4-quartos-higienopolis/venda,0
+/imovel/146903/apartamento-4-quartos-higienopolis/venda,1
+/imovel/146909/apartamento-3-quartos-higienopolis/venda,1
+/imovel/146913/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/146954/cobertura-3-quartos-higienopolis/venda/,0
+/imovel/146966/apartamento-2-quartos-bairro/venda,1
+/imovel/146966/apartamento-2-quartos-higienopolis/venda,1
+/imovel/147116/apartamento-3-quartos-perdizes/venda,0
+/imovel/147133/apartamento-3-quartos-consolacao/a-venda,0
+/imovel/147148/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/147161/comercial-0-quartos-bairro/venda,1
+/imovel/147161/comercial-perdizes/venda/,1
+/imovel/147294/apartamento-4-quartos-bairro/venda,1
+/imovel/147350/apartamento-1-quarto-santa-cecilia/a-venda,0
+/imovel/147446/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147536/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/147554/apartamento-3-quartos-bairro/venda,1
+/imovel/147554/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/147599/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/147613/apartamento-4-quartos-higienopolis/aluguel,1
+/imovel/147635/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147734/cobertura-3-quartos-higienopolis/aluguel/,0
+/imovel/147750/apartamento-4-quartos-higienopolis/venda,0
+/imovel/147758/cobertura-3-quartos-higienopolis/venda/,0
+/imovel/147759/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147828/cobertura-higienopolis/a-venda,0
+/imovel/147835/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/147931/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148071/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148095/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148112/apartamento-4-quartos-higienopolis/a-venda/,0
+/imovel/148112/apartamento-4-quartos-higienopolis/venda/,0
+/imovel/148171/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148180/cobertura-4-quartos-higienopolis/venda,0
+/imovel/148184/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148185/apartamento-4-quartos-higienopolis/venda/,0
+/imovel/148196/apartamento-2-quartos-higienopolis/a-venda/,0
+/imovel/148196/apartamento-2-quartos-higienopolis/venda/,1
+/imovel/148197/apartamento-4-quartos-bairro/venda,1
+/imovel/148227/apartamento-4-quartos-higienopolis/a-venda,1
+/imovel/148249/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148302/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148357/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148358/apartamento-3-quartos-bairro/venda,1
+/imovel/148363/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148371/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148382/apartamento-4-quartos-higienopolis/venda/,0
+/imovel/148426/apartamento-4-quartos-higienopolis/venda/,0
+/imovel/148430/apartamento-2-quartos-higienopolis/aluguel/,0
+/imovel/148455/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148455/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148461/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148474/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/148507/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148532/apartamento-3-quartos-higienopolis/a-venda/,0
+/imovel/148532/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148534/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148535/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148596/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/148596/apartamento-3-quartos-higienopolis/aluguel/,0
+/imovel/148623/apartamento-3-quartos-higienopolis/a-venda,0
+/imovel/148626/apartamento-1-quarto-higienopolis/a-venda/,0
+/imovel/148629/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148654/apartamento-2-quartos-higienopolis/venda/,0
+/imovel/148767/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/148777/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/148820/apartamento-4-quartos-higienopolis/venda,0
+/imovel/148842/apartamento-2-quartos-higienopolis/venda,0
+/imovel/148901/apartamento-2-quartos-higienopolis/aluguel,0
+/imovel/148976/apartamento-1-quarto-perdizes/aluguel,0
+/imovel/148993/apartamento-2-quartos-higienopolis/venda,1
+/imovel/149032/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149110/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149134/apartamento-4-quartos-higienopolis/venda,0
+/imovel/149178/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/149178/apartamento-3-quartos-higienopolis/aluguel/,1
+/imovel/149267/apartamento-2-quartos-bairro/venda,1
+/imovel/149288/apartamento-34-quartos-jardins/venda,1
+/imovel/149333/casa-comercial-0-quartos-bairro/venda,1
+/imovel/149386/apartamento-4-quartos-bairro/venda,1
+/imovel/149408/apartamento-4-quartos-higienopolis/aluguel,1
+/imovel/149610/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149652/apartamento-2-quartos-higienopolis/aluguel,1
+/imovel/149670/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149697/apartamento-2-quartos-higienopolis/aluguel,1
+/imovel/149785/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149798/cobertura-4-quartos-bairro/aluguel,1
+/imovel/149798/cobertura-4-quartos-higienopolis/aluguel,1
+/imovel/149884/apartamento-3-quartos-bairro/venda,1
+/imovel/149889/apartamento-4-quartos-higienopolis/aluguel,1
+/imovel/149897/cobertura-3-quartos-bairro/venda,1
+/imovel/149900/apartamento-2-quartos-bairro/venda,1
+/imovel/149968/apartamento-3-quartos-bairro/venda,1
+/imovel/149968/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149982/apartamento-3-quartos-higienopolis/venda,1
+/imovel/150010/apartamento-3-quartos-bairro/venda,1
+/imovel/150028/apartamento-3-quartos-bairro/venda,1
+/imovel/150046/apartamento-3-quartos-bairro/venda,1
+/imovel/150075/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/150084/apartamento-4-quartos-perdizes/venda,1
+/imovel/150125/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/150138/apartamento-4-quartos-bairro/aluguel,1
+/imovel/150254/apartamento-3-quartos-bairro/venda,1
+/imovel/19301/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/93626/comercial-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/apartamento-3-quartos-108m2-146673,0
+/imovel/apartamento-3-quartos-125m2-147410,0
+/imovel/apartamento-3-quartos-126m2-148733,0
+/imovel/apartamento-3-quartos-130m2-147035,0
+/imovel/apartamento-3-quartos-156m2-147148,0
+/imovel/apartamento-3-quartos-208m2-148328,0
+/imovel/apartamento-3-quartos-230m2-148249,0
+/imovel/apartamento-3-quartos-240m2-148071,0
+/imovel/apartamento-4-quartos-230m2-146654,0
+/imovel/apartamento-4-quartos-318m2-147924,0
+/imovel/apartamento-higienopolis-2-quartos-112m2-147298,0
+/imovel/apartamento-higienopolis-3-quartos-150m2-148079,0
+/imovel/apartamento-higienopolis-3-quartos-180m2-147614,0
+/imovel/apartamento-higienopolis-3-quartos-180m2-148098,0
+/imovel/apartamento-higienopolis-3-quartos-269m2-146832,0
+/imovel/apartamento-higienopolis-3-quartos-335m2-147727,0
+/imovel/apartamento-higienopolis-4-quartos-308m2-148112,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-104m2-145604,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-168m2-94677,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-190m2-136308,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-192.5m2-145834,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-200m2-145211,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-200m2-145262,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-202m2-120843,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-245m2-141913,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-260m2-113750,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-108507,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-144378,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-424m2-89521,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-500m2-140194,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-150m2-141448,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-182m2-134181,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-104m2-132107,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-115m2-140334,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-122.73m2-142751,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-140353,0
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-141003,0
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-350m2-146606,0
+/imovel/apartamento/150122,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-320m2-129412,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-350m2-130897,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-365m2-141636,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-447m2-113106,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-500m2-137722,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-600m2-125939,0
+/imovel/cobertura-3-quartos-180m2-147836,0
+/imovel/cobertura-4-quartos-320m2-147670,0
+/imovel/cobertura-higienopolis-3-quartos-125m2-147758,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-180m2-146409,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-240.12m2-146431,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-320m2-146344,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-360m2-93625,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-466m2-144065,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-5-quartos-1200m2-145103,0
+/imovel/cobertura-higienopolis-sao-paulo-sp-5-quartos-460m2-142570,0
+/sao-paulo-sob-um-novo-angulo-descubra-as-vantagens-de-comprar-uma-cobertura-em-sao-paulo,1
+/vale-a-pena-investir-em-um-imovel-com-4-dormitorios-em-perdizes/,0
+/varanda-gourmet-apartamento,1
+
+# Data de início: 20250101
+# Data de término: 20250429
+Página de destino + string de consulta,Impressões orgânicas da Pesquisa Google
+/,43471
+/o-que-e-penthouse/,46803
+/comprar-apartamento-em-higienopolis/,35599
+/comprar-apartamento-em-higienopolis,0
+/o-que-e-penthouse,0
+/apartamento-para-alugar-higienopolis/,15802
+/comprar-apartamento-em-perdizes,0
+/blog,0
+/apartamento-para-alugar-higienopolis,0
+/busca/,12096
+/apartamento-de-alto-padrao-em-higienopolis/,11984
+/comprar-apartamento-em-perdizes/,10732
+/artacho-jurado-um-dos-simbolos-de-higienopolis/,9579
+/contato/,9576
+/casas-a-venda-no-pacaembu/,9572
+/sobre/,9416
+/busca,0
+/arquitetos-da-decada-de-60-que-construiram-em-higienopolis/,6663
+/colegio-sion-e-a-tradicao-em-higienopolis/,6585
+/edificio-prudencia-avenida-higienopolis/,5815
+/blog/,5805
+/artacho-jurado-um-dos-simbolos-de-higienopolis,0
+/conheca-a-historia-de-5-mulheres-que-dao-nome-as-ruas-de-higienopolis,0
+/apartamento-de-alto-padrao-em-higienopolis,0
+/hospital-samaritano-referencia-medica-em-higienopolis/,4376
+/a-historia-do-edificio-domus/,4070
+/conheca-a-historia-de-5-mulheres-que-dao-nome-as-ruas-de-higienopolis/,3922
+/casas-a-venda-no-pacaembu,0
+/05-projetos-da-arquitetura-moderna-brasileira/,3451
+/apartamento-alto-padrao-perdizes/,3385
+/tradicao-e-beleza-a-historia-do-colegio-rio-branco/,3308
+/o-que-e-um-loft-conheca-a-versatilidade-desse-tipo-de-imovel,0
+/o-conceito-de-loft/,3055
+/edificio-prudencia-avenida-higienopolis,0
+/cobertura-em-higienopolis/,2703
+/edificios-memoraveis-em-higienopolis-com-a-assinatura-de-david-libeskind/,2650
+/pretende-morar-em-higienopolis-saiba-o-que-fazer-nesse-bairro/,2647
+/mapa-arquitetonico-dos-palacetes-e-mansoes-de-higienopolis-1890-1932,0
+/edificios-memoraveis-em-higienopolis-com-a-assinatura-de-david-libeskind,0
+/arquitetos-da-decada-de-60-que-construiram-em-higienopolis,0
+/hospital-samaritano-referencia-medica-em-higienopolis,0
+/cobertura-em-perdizes/,2182
+/franz-heep-icone-da-arquitetura-paulistana,0
+/apartamento-de-3-dormitorios-em-higienopolis/,2091
+/centro-comercial-completo-dentro-de-higienopolis/,2079
+/cobertura-em-higienopolis,0
+/contato,49
+/cobertura-em-perdizes,0
+/edificio-lausanne-arte-fora-do-museu-na-avenida-higienopolis/,2012
+/franz-heep-icone-da-arquitetura-paulistana/,1989
+/apartamento-4-dormitorios-em-higienopolis/,1917
+/casas-no-estilo-modernista-por-que-sao-tao-procuradas/,1898
+/a-historia-do-edificio-domus,0
+/vale-a-pena-morar-no-pacaembu-conheca-alguns-lugares-de-entretenimento/,1570
+/05-projetos-da-arquitetura-moderna-brasileira,0
+/apartamento-de-3-dormitorios-em-higienopolis,0
+/edificio-apracs-arte-modernista-e-sofisticacao-na-avenida-higienopolis,0
+/vilanova-artigas-o-grande-professor/,1499
+/reforma-de-apartamento-transformacoes-surpreendentes/,1454
+/apartamento-reformado/,1365
+/edificio-louveira-e-a-paisagem-campestre-de-rebolo/,1343
+/colegio-sion-e-a-tradicao-em-higienopolis,0
+/apartamento-4-dormitorios-em-perdizes/,1179
+/pacaembu-e-suas-obras-historicas/,1166
+/praca-villaboim-higienopolis/,1164
+/apartamento-reformado,0
+/edificio-louveira-e-a-paisagem-campestre-de-rebolo,0
+/apartamento-para-alugar-sao-paulo,0
+/edificio-itamarati-arquitetura-modernista-e-o-charme-dos-apartamentos-antigos-em-higienopolis,0
+/aluguel-apartamento-perdizes,0
+/rino-levi-o-modernismo-em-higienopolis/,1044
+/apartamento-alto-padrao-perdizes,0
+/coberturas-a-venda-em-sao-paulo/,840
+/edificio-lausanne-arte-fora-do-museu-na-avenida-higienopolis,0
+/edificio-lausanne-um-icone-da-arquitetura-modernista-na-avenida-higienopolis,0
+/o-toque-artistico-no-edificio-nobel/,821
+/apartamentos-de-alto-padrao-em-sao-paulo,0
+/imovel/147255/apartamento-2-quartos-bairro/venda,0
+/apartamentos-de-alto-padrao-dos-anos-60-e-70-sao-otimas-opcoes-em-higienopolis,0
+/apartamentos-de-alto-padrao-dos-anos-60-e-70-sao-otimas-opcoes-em-higienopolis/,772
+/sobre,73
+/imovel-em-higienopolis,0
+/praca-villaboim-higienopolis,0
+/apartamento-4-dormitorios-em-higienopolis,0
+/condominio-kumpera-edificios-antonio-e-victor,0
+/lucjan-korngold-a-classe-polonesa,0
+/apartamento-4-dormitorios-em-perdizes,0
+/como-morar-e-trabalhar-no-mesmo-imovel/,586
+/imovel/132590/apartamento-3-quartos-higienopolis/venda,0
+/descubra-quem-foram-os-homens-que-da%CC%83o-nome-as-ruas-principais-de-higienopolis/,552
+/imovel-em-higienopolis/,500
+/lucjan-korngold-a-classe-polonesa/,514
+/a-tendencia-do-retrofit-em-apartamentos-em-higienopolis/,507
+/imovel/132590/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,503
+/por-que-investir-em-uma-cobertura-em-perdizes/,467
+/apartamentos-de-alto-padrao-em-sao-paulo/,464
+/apartamentos-de-3-dormitorios-em-higienopolis-um-olhar-sobre-o-periodo-de-1968-a-1985/,463
+/o-toque-artistico-no-edificio-nobel,0
+/tendencias-de-luxo-na-arquitetura-e-no-design-de-interiores/,459
+/morar-em-sao-paulo-conheca-os-melhores-bairros/,446
+/comprar-apartamento-para-reformar-estrategias-para-valorizacao,0
+/tradicao-e-beleza-a-historia-do-colegio-rio-branco,0
+/apartamento-para-alugar-em-higienopolis,0
+/pretende-morar-em-higienopolis-saiba-o-que-fazer-nesse-bairro,0
+/imoveis-a-venda-em-pinheiros,0
+/comprar-apartamento-para-reformar-estrategias-para-valorizacao/,402
+/vilanova-artigas-o-grande-professor,0
+/victor-reif-da-bauhaus-a-higienopolis/,339
+/coberturas-a-venda-em-sao-paulo,0
+/tres-passos-fundamentais-para-um-investimento-seguro-em-imoveis/,332
+/conheca-as-principais-taxas-ao-comprar-um-imovel/,319
+/condominio-kumpera-edificios-antonio-e-victor/,308
+/victor-reif-da-bauhaus-a-higienopolis,0
+/apartamentos-em-higienopolis-historia-arquitetura-e-muita-qualidade-de-vida/,300
+/rino-levi-o-modernismo-em-higienopolis,0
+/as-coberturas-imponentes-de-higienopolis/,293
+/author/seo-rodolfo/page/2/,291
+/pacaembu-e-suas-obras-historicas,0
+/apartamento-a-venda-perdizes/,276
+/edificio-helenita/,264
+/o-que-e-um-loft-conheca-a-versatilidade-desse-tipo-de-imovel/,237
+/apartamento-de-luxo-em-sao-paulo-2/,234
+/apartamento-de-luxo-em-sao-paulo/,191
+/vale-a-pena-morar-no-pacaembu-conheca-alguns-lugares-de-entretenimento,0
+/imovel/148363/apartamento-3-quartos-bairro/venda,0
+/conhec%CC%A7a-6-tipos-de-apartamentos-e-descubra-qual-e-o-melhor-para-voce%CC%82/,35
+/casas-no-estilo-modernista-por-que-sao-tao-procuradas,0
+/edificio-helenita-jorge-zalszupin,0
+/imoveis-a-venda-em-pinheiros/,133
+/author/mello-imoveis/page/2/,128
+/dicas-para-um-projeto-funcional-de-cozinha/,126
+/imovel/147115/apartamento-3-quartos-bairro/venda,0
+/imovel/147255/apartamento-3-quartos-higienopolis/venda,2
+/morar-em-sao-paulo-conheca-os-melhores-bairros,0
+/busca?categoria=Casa,0
+/author/mello-imoveis/page/4/,112
+/apartamento-de-luxo-com-piscina/,103
+/busca?categoria=Apartamento,0
+/imoveis-a-venda-em-higienopolis-2,0
+/morar-em-higienopolis/,101
+/cobertura-higienopolis/,92
+/casa-alto-padrao-com-piscina/,82
+/apartamento-de-luxo-em-sao-paulo,0
+/aluguel-apartamento-pacaembu,0
+/imovel-em-perdizes/,67
+/como-morar-e-trabalhar-no-mesmo-imovel,0
+/iluminacao-em-apartamento-5-dicas-para-valorizar-seu-espaco/,70
+/apartamentos-de-3-dormitorios-em-higienopolis-um-olhar-sobre-o-periodo-de-1968-a-1985,0
+/author/mello-imoveis/page/3/,67
+/imovel/119045/apartamento-4-quartos-perdizes-sao-paulo/a-venda,65
+/imovel/141232/cobertura-3-quartos-higienopolis/venda,0
+/cobertura-pacaembu,0
+/author/mello-imoveis/,63
+/imoveis-a-venda-em-perdizes/,59
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-354m2-146574,59
+/imovel/141730/apartamento-4-quartos-higienopolis/venda,0
+/conheca-o-arquiteto-jorge-zalszupin-design-moderno-brasileiro,0
+/anunciar,0
+/morar-em-higienopolis,0
+/a-tendencia-do-retrofit-em-apartamentos-em-higienopolis,0
+/imovel/144077/apartamento-3-quartos-higienopolis/venda,0
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-220m2-137797,49
+/centro-comercial-completo-dentro-de-higienopolis,0
+/imovel/141514/apartamento-3-quartos-higienopolis/venda,0
+/tendencias-de-luxo-na-arquitetura-e-no-design-de-interiores-2/,48
+/trabalhe-conosco,0
+/descubra-quem-foram-os-homens-que-dao-nome-as-ruas-principais-de-higienopolis,0
+/aluguel-apartamento-pacaembu/,43
+/imoveis-a-venda-em-perdizes,0
+/imovel/141619/apartamento-3-quartos-higienopolis-sao-paulo/aluguel/,40
+/encontre-o-imovel-ideal-em-perdizes/,39
+/apartamentos-em-higienopolis-historia-arquitetura-e-muita-qualidade-de-vida,0
+/como-e-a-area-gourmet-veja-inspiracoes-para-deixa-la-mais-bonita/,37
+/busca?categoria=Casa+comercial,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-160m2-132590,35
+/imovel/111041/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,34
+/apartamento-a-venda-pinheiros/,30
+/apartamento-a-venda-higienopolis-2,0
+/apartamento-a-venda-perdizes,0
+/busca?categoria=Cobertura,0
+/imovel/141559/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,31
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-212m2-144992,31
+/imovel/150159/apartamento-3-quartos-bairro/venda,0
+/corretor-de-imoveis-de-luxo,0
+/imovel/123261/casa-4-quartos-pacaembu-sao-paulo/a-venda,29
+/anuncie-seu-imovel,0
+/casa-alto-padrao-com-piscina,0
+/anuncie,27
+/design-de-interiores-para-apartamentos-inspiracoes-para-o-verao/,26
+/imovel/141690/apartamento-4-quartos-higienopolis/venda,0
+/politica-privacidade,26
+/avaliacao-imobiliaria-como-saber-o-preco-justo-do-seu-imovel-em-sao-paulo,0
+/imovel-de-luxo,0
+/imoveis-alto-padrao,0
+/pioneirismo-do-mackenzie-na-educacao-e-arquitetura/,24
+/imovel/146606/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,23
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-144130,23
+/cobertura-perdizes,0
+/apartamento-3-quartos-alto-padrao,0
+/blog?categoria=Cotidiano,0
+/imoveis-a-venda-em-higienopolis,0
+/imovel/106502/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,21
+/imovel/147020/apartamento-3-quartos-higienopolis/venda,0
+/imovel/141297/apartamento-4-quartos-higienopolis/venda,0
+/imovel/cobertura-perdizes-sao-paulo-sp-3-quartos-310m2-141546,20
+/apartamento-de-luxo-com-piscina,0
+/imovel/115010/casa-3-quartos-pacaembu-sao-paulo/a-venda,17
+/imovel/137797/apartamento-3-quartos-jardins-sao-paulo/a-venda/,19
+/imovel/141232/cobertura-3-quartos-higienopolis-sao-paulo/venda?imprimir=141232,19
+/imovel/146604/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,19
+/imovel/149179/cobertura-4-quartos-bairro/venda,0
+/apartamento-3-quartos-alto-padrao/,18
+/apartamento-a-venda-pinheiros,0
+/blog/Arquitetura/pacaembu-e-suas-obras-historicas,0
+/imovel/148841/casa-3-quartos-pacaembu/aluguel/,18
+/reformar-um-imovel-ou-comprar-um-reformado-qual-vale-mais-a-pena,0
+/as-coberturas-imponentes-de-higienopolis,0
+/corretor-de-imoveis-de-luxo/,17
+/imovel/132590/apartamento-3-quartos-higienopolis-sao-paulo/venda/,17
+/imovel/139921/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,17
+/imovel/146865/apartamento-4-quartos-higienopolis/venda,17
+/imovel/149510/apartamento-1-quartos-bairro/aluguel,0
+/aluguel-apartamento-higienopolis,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-159m2-137968,16
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-475m2-140150,16
+/imobiliaria-de-alto-padrao,0
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,15
+/imovel/143955/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147081/apartamento-3-quartos-higienopolis/venda,15
+/imovel/148336/apartamento-3-quartos-higienopolis/venda/,15
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-136990,15
+/imovel/casa-4-quartos-500m2-148072,15
+/reformar-um-imovel-ou-comprar-um-reformado-qual-vale-mais-a-pena/,15
+/5-vantagens-de-morar-em-um-apartamento-com-quatro-quartos-em-higienopolis,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-144129,14
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-126.09m2-143257,14
+/blog/page/2/,13
+/busca/?finalidade=Venda&codigo=145834&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=codigo&pagina=1,11
+/imovel/106132/cobertura-7-quartos-higienopolis/venda,0
+/imovel/148363/apartamento-3-quartos-higienopolis/venda,13
+/imovel/149365/apartamento-3-quartos-bairro/venda,0
+/apartamento-alto-padrao-com-suite,0
+/cobertura-pacaembu/,12
+/imovel/137273/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,12
+/imovel/141270/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,12
+/imovel/146825/apartamento-2-quartos-higienopolis/a-venda,12
+/imovel/146919/apartamento-1-quartos-bairro/venda,0
+/imovel/83159/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,12
+/sao-paulo-sob-um-novo-angulo-descubra-as-vantagens-de-comprar-uma-cobertura-em-sao-paulo/,10
+/?cache=processar,0
+/apartamento-para-alugar-sao-paulo/,11
+/imovel/107422/cobertura-4-quartos-perdizes-sao-paulo/a-venda/,11
+/imovel/149316/apartamento-3-quartos-bairro/venda,0
+/imovel/149360/apartamento-3-quartos-bairro/venda,0
+/imovel/150266/apartamento-3-quartos-bairro/venda,0
+/imovel/93626/comercial-4-quartos-higienopolis-sao-paulo/venda,11
+/imovel/99250/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,11
+/imovel/apartamento-2-quartos-100m2-146825,11
+/logomello-white.webp,0
+/politica-de-privacidade/,11
+/imovel/146031/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,10
+/imovel/148667/cobertura-4-quartos-bairro/venda,0
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-199m2-146265,10
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-1000m2-123261,10
+/anuncie-seu-imovel/,9
+/conheca-as-principais-taxas-ao-comprar-um-imovel,0
+/imoveis/144296/,9
+/imovel/111041/apartamento-4-quartos-higienopolis-sao-paulo/venda/,9
+/imovel/136275/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,9
+/imovel/136990/apartamento-4-quartos-higienopolis/venda,0
+/imovel/137968/apartamento-4-quartos-higienopolis-sao-paulo/venda,9
+/imovel/141730/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,9
+/imovel/145263/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/147765/apartamento-4-quartos-bairro/venda,0
+/imovel/149824/apartamento-3-quartos-higienopolis/venda,0
+/imovel/apartamento-4-quartos-419m2-148479,9
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-240m2-140651,9
+/conheca-6-tipos-de-apartamentos-e-descubra-qual-e-o-melhor-para-voce,0
+/imoveis/102771/,5
+/imoveis/93625/,8
+/imovel/131989/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,8
+/imovel/144129/apartamento-4-quartos-higienopolis/venda,0
+/imovel/147013/apartamento-3-quartos-bairro/aluguel,0
+/imovel/148667/cobertura-4-quartos-higienopolis/venda,0
+/imovel/148861/apartamento-4-quartos-bairro/venda,0
+/imovel/149589/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/149984/apartamento-3-quartos-bairro/venda,0
+/imovel/150027/apartamento-3-quartos-bairro/venda,0
+/imovel/150053/apartamento-4-quartos-bairro/venda,0
+/imovel/150145/apartamento-3-quartos-bairro/aluguel,0
+/imovel/apartamento-3-quartos-205m2-148175,8
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-170m2-141594,8
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-228m2-145842,8
+/o-conceito-de-loft,0
+/apartamento-de-3-dormitorios-em-higienopolis//?pagina=24,0
+/apartamento-de-luxo-pequeno,0
+/author/mello-imoveis/page/5/,7
+/empreendimento,0
+/imovel/121444/cobertura-4-quartos-perdizes/venda,0
+/imovel/129959/apartamento-3-quartos-higienopolis-sao-paulo/venda/,7
+/imovel/132788/casa-5-quartos-pacaembu/venda,0
+/imovel/135648/casa-4-quartos-pacaembu-sao-paulo/a-venda/,7
+/imovel/137797/apartamento-3-quartos-jardins-sao-paulo/venda,7
+/imovel/140191/apartamento-4-quartos-higienopolis/venda,0
+/imovel/140248/apartamento-3-quartos-higienopolis/venda,0
+/imovel/141433/apartamento-4-quartos-higienopolis/venda,0
+/imovel/145166/cobertura-3-quartos-higienopolis-sao-paulo/venda,7
+/imovel/145836/apartamento-4-quartos-higienopolis/venda,0
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/venda,6
+/imovel/147037/apartamento-4-quartos-higienopolis/a-venda/,7
+/imovel/147938/apartamento-3-quartos-bairro/venda,0
+/imovel/148182/apartamento-2-quartos-bairro/venda,0
+/imovel/148336/apartamento-3-quartos-higienopolis/a-venda,7
+/imovel/148336/apartamento-3-quartos-higienopolis/venda,6
+/imovel/148363/apartamento-3-quartos-higienopolis/venda/,7
+/imovel/148993/apartamento-2-quartos-bairro/venda,0
+/imovel/149002/apartamento-4-quartos-higienopolis/venda,7
+/imovel/149424/apartamento-4-quartos-bairro/venda,0
+/imovel/149601/apartamento-3-quartos-bairro/venda,0
+/imovel/149732/apartamento-2-quartos-bairro/venda,0
+/imovel/150122/apartamento-3-quartos-bairro/venda,0
+/imovel/150159/apartamento-3-quartos-higienopolis/venda,0
+/imovel/apartamento-3-quartos-181m2-147599,7
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-826m2-128805,7
+/imovel/comercial-higienopolis-sao-paulo-sp-40m2-144762,7
+/por-que-investir-em-uma-cobertura-em-perdizes,0
+/?s={search_term_string},6
+/apartamento-a-venda-higienopolis,0
+/busca//?pagina=1,0
+/casa-de-alto-padrao-em-condominio-fechado/,6
+/casas-alto-padrao-em-sao-paulo,0
+/como-e-a-area-gourmet-veja-inspiracoes-para-deixa-la-mais-bonita,0
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,6
+/imovel/123261/casa-4-quartos-pacaembu/venda,0
+/imovel/125181/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,6
+/imovel/128939/casa-3-quartos-pacaembu-sao-paulo/a-venda/,5
+/imovel/136274/comercial-higienopolis-sao-paulo/aluguel?imprimir=136274,6
+/imovel/138645/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,5
+/imovel/144992/apartamento-3-quartos-consolacao-sao-paulo/venda/,6
+/imovel/145962/apartamento-3-quartos-higienopolis/venda,0
+/imovel/146221/cobertura-2-quartos-higienopolis-sao-paulo/a-venda/,6
+/imovel/146472/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147113/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147115/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147116/apartamento-3-quartos-bairro/venda,0
+/imovel/147670/cobertura-4-quartos-bairro/venda,0
+/imovel/147944/apartamento-3-quartos-bairro/venda,0
+/imovel/148371/apartamento-3-quartos-bairro/venda,0
+/imovel/148392/cobertura-3-quartos-higienopolis/venda,0
+/imovel/148461/apartamento-3-quartos-bairro/venda,0
+/imovel/148507/apartamento-3-quartos-bairro/venda,0
+/imovel/148841/casa-3-quartos-bairro/aluguel,0
+/imovel/149148/casa-4-quartos-bairro/venda,0
+/imovel/149177/apartamento-3-quartos-bairro/venda,0
+/imovel/149333/casa-comercial-pacaembu/venda,0
+/imovel/149747/apartamento-3-quartos-bairro/venda,0
+/imovel/149754/apartamento-4-quartos-higienopolis/venda,0
+/imovel/149982/apartamento-3-quartos-bairro/venda,0
+/imovel/150263/apartamento-3-quartos-bairro/aluguel,0
+/imovel/19731/cobertura-4-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/89521/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/97763/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,6
+/imovel/apartamento-2-quartos-148m2-146966,6
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-145m2-145398,6
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-230m2-144076,6
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-170m2-133672,6
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-1000m2-132788,6
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-900m2-126761,6
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-598m2-125440,6
+/reforma-de-apartamento-transformacoes-surpreendentes,0
+/apartamento-a-venda-higienopolis/,5
+/apartamento-para-alugar-perdizes/,5
+/casas-de-alto-padrao-em-sao-paulo/,5
+/cobertura-perdizes/,5
+/imovel/107422/cobertura-4-quartos-perdizes/venda,0
+/imovel/119680/apartamento-4-quartos-higienopolis/venda,0
+/imovel/129263/casa-3-quartos-pacaembu-sao-paulo/a-venda/,5
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/venda,2
+/imovel/139465/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/140191/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/140194/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,5
+/imovel/141619/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,5
+/imovel/141684/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/141923/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/143151/apartamento-3-quartos-higienopolis/venda,0
+/imovel/144918/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,5
+/imovel/145632/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145842/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,3
+/imovel/145907/apartamento-3-quartos-higienopolis/venda,0
+/imovel/146268/apartamento-5-quartos-higienopolis/venda,0
+/imovel/146425/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/146469/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,5
+/imovel/146606/apartamento-4-quartos-perdizes-sao-paulo/venda/,5
+/imovel/146606/apartamento-4-quartos-perdizes/venda,0
+/imovel/146755/apartamento-3-quartos-higienopolis/venda/,5
+/imovel/146896/apartamento-4-quartos-bairro/venda,0
+/imovel/146903/apartamento-4-quartos-bairro/venda,0
+/imovel/147205/casa-3-quartos-higienopolis/a-venda,5
+/imovel/147747/apartamento-4-quartos-bairro/venda,0
+/imovel/148182/apartamento-2-quartos-higienopolis/venda,0
+/imovel/148864/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148973/casa-4-quartos-bairro/venda,0
+/imovel/149171/apartamento-2-quartos-bairro/venda,0
+/imovel/149888/apartamento-4-quartos-bairro/venda,0
+/imovel/149948/apartamento-3-quartos-bairro/aluguel,0
+/imovel/150032/apartamento-3-quartos-bela-vista/venda,0
+/imovel/150242/apartamento-3-quartos-bairro/aluguel,0
+/imovel/150284/apartamento-3-quartos-bairro/venda,0
+/imovel/apartamento-3-quartos-210m2-147133,5
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-130m2-145632,5
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-350m2-141433,5
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-400m2-145240,5
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-699m2-141684,5
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-141450,5
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-240m2-122711,5
+/imovel/comercial-higienopolis-sao-paulo-sp-58m2-144903,5
+/apartamento-a-venda-pacaembu/,4
+/apartamento-para-alugar-pinheiros/,4
+/casas-de-alto-padrao-em-sao-paulo,0
+/dicas-para-um-projeto-funcional-de-cozinha,0
+/imoveis/134658/,4
+/imovel/106132/cobertura-7-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/112644/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,4
+/imovel/120881/apartamento-4-quartos-jardins-sao-paulo/a-venda/,4
+/imovel/121639/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,3
+/imovel/125982/cobertura-3-quartos-perdizes/venda,0
+/imovel/128805/casa-5-quartos-pacaembu-sao-paulo/a-venda/,4
+/imovel/132049/apartamento-4-quartos-higienopolis-sao-paulo/venda/,3
+/imovel/136275/apartamento-3-quartos-higienopolis/venda,0
+/imovel/136451/apartamento-3-quartos-perdizes/aluguel,0
+/imovel/137749/comercial-jardins-sao-paulo/aluguel,4
+/imovel/138645/apartamento-4-quartos-higienopolis/venda,0
+/imovel/140651/apartamento-3-quartos-higienopolis-sao-paulo/venda/,4
+/imovel/140651/apartamento-3-quartos-higienopolis/venda,0
+/imovel/141431/apartamento-4-quartos-higienopolis/venda,0
+/imovel/141437/apartamento-4-quartos-higienopolis/venda,0
+/imovel/141515/apartamento-3-quartos-higienopolis-sao-paulo/venda,4
+/imovel/141684/apartamento-4-quartos-higienopolis/venda,0
+/imovel/143650/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/144079/apartamento-4-quartos-higienopolis/venda,0
+/imovel/144859/cobertura-3-quartos-higienopolis/venda,0
+/imovel/145211/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145544/cobertura-2-quartos-higienopolis/venda,0
+/imovel/145566/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,4
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,4
+/imovel/146237/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/146832/apartamento-3-quartos-higienopolis/aluguel/,4
+/imovel/147178/apartamento-3-quartos-higienopolis/a-venda,4
+/imovel/147300/apartamento-3-quartos-higienopolis/a-venda,4
+/imovel/147758/cobertura-3-quartos-higienopolis/a-venda/,4
+/imovel/147765/apartamento-4-quartos-higienopolis/venda/,4
+/imovel/148034/apartamento-3-quartos-higienopolis/venda/,4
+/imovel/148227/apartamento-4-quartos-bairro/venda,0
+/imovel/148715/apartamento-4-quartos-bairro/venda,0
+/imovel/148752/apartamento-3-quartos-bairro/venda,0
+/imovel/149447/apartamento-2-quartos-higienopolis/venda,0
+/imovel/149683/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149728/apartamento-3-quartos-bairro/venda,0
+/imovel/149732/apartamento-2-quartos-higienopolis/venda,0
+/imovel/149787/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149902/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149914/apartamento-3-quartos-bairro/venda,0
+/imovel/149965/cobertura-2-quartos-bairro/venda,0
+/imovel/149966/apartamento-2-quartos-higienopolis/venda,0
+/imovel/150075/apartamento-3-quartos-higienopolis/venda,0
+/imovel/150138/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/150160/apartamento-3-quartos-bairro/venda,0
+/imovel/150176/apartamento-3-quartos-bairro/venda,0
+/imovel/apartamento-3-quartos-140m2-148623,4
+/imovel/apartamento-3-quartos-163m2-148777,4
+/imovel/apartamento-4-quartos-438m2-148385,4
+/imovel/apartamento-higienopolis-sao-paulo-sp-2-quartos-108m2-138732,4
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-304m2-141437,4
+/imovel/apartamento-higienopolis-sao-paulo-sp-5-quartos-538m2-146268,4
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-251m2-125386,4
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-230m2-127966,4
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-274m2-120881,4
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-184m2-146105,4
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-307m2-136561,4
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-320m2-146210,4
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-660m2-130947,4
+/imovel/casa-pacaembu-sao-paulo-sp-5-quartos-800m2-129332,4
+/imovel/cobertura-higienopolis-3-quartos-250m2-146793,4
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-376m2-139576,4
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-400m2-103013,4
+/imovel/comercial-higienopolis-sao-paulo-sp-64m2-133930,4
+/pagina-teste-segundo-semestre-mello-imoveis/,4
+/politica-de-privacidade,0
+/aluguel-apartamento-perdizes/,3
+/apartamento-a-venda-pacaembu,0
+/apartamento-alto-padrao-pinheiros,0
+/apartamento-de-luxo-em-sao-paulo-2,0
+/apartamento-de-luxo-pequeno/,3
+/blog/page/3/?cat=im%C3%B3veis,3
+/category/arquitetura/page/2/,3
+/coberturas-a-venda-em-sao-paulo//?pagina=3,0
+/comprar-apartamento-de-luxo,0
+/condominio-alto-padrao,0
+/domus,0
+/imobiliaria-de-alto-padrao/,3
+/imovel/108507/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/131546/casa-4-quartos-pacaembu-sao-paulo/a-venda/,3
+/imovel/132851/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/136984/apartamento-3-quartos-higienopolis/venda,0
+/imovel/141270/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/141357/casa-comercial-0-quartos-higienopolis/aluguel,0
+/imovel/141431/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,3
+/imovel/141546/cobertura-3-quartos-perdizes/venda,0
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,3
+/imovel/141885/apartamento-3-quartos-higienopolis-sao-paulo/venda,3
+/imovel/141913/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,3
+/imovel/142606/apartamento-4-quartos-higienopolis/venda,0
+/imovel/143175/apartamento-2-quartos-higienopolis/venda,0
+/imovel/144076/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,3
+/imovel/144135/apartamento-5-quartos-higienopolis/venda,0
+/imovel/145026/cobertura-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/145150/apartamento-4-quartos-higienopolis/venda,0
+/imovel/145262/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145265/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,3
+/imovel/145856/casa-3-quartos-perdizes/venda,0
+/imovel/145907/apartamento-3-quartos-higienopolis-sao-paulo/venda,3
+/imovel/145995/apartamento-3-quartos-higienopolis-sao-paulo/venda/,3
+/imovel/146237/apartamento-4-quartos-higienopolis/venda,0
+/imovel/146431/cobertura-3-quartos-higienopolis-sao-paulo/a-venda/,3
+/imovel/146509/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,3
+/imovel/146558/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,3
+/imovel/146793/cobertura-3-quartos-higienopolis/a-venda,3
+/imovel/146803/apartamento-4-quartos-bairro/aluguel,0
+/imovel/147148/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147162/comercial-0-quartos-bairro/venda,0
+/imovel/147229/apartamento-3-quartos-bairro/venda,0
+/imovel/147503/apartamento-2-quartos-higienopolis/venda,1
+/imovel/147591/apartamento-2-quartos-higienopolis/venda,3
+/imovel/147614/apartamento-3-quartos-higienopolis/aluguel/,3
+/imovel/147731/apartamento-7-quartos-higienopolis/a-venda,3
+/imovel/148073/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148302/apartamento-3-quartos-bairro/venda,0
+/imovel/148382/apartamento-4-quartos-higienopolis/venda,3
+/imovel/148621/apartamento-3-quartos-bairro/venda,0
+/imovel/148838/apartamento-3-quartos-bairro/venda,0
+/imovel/148863/apartamento-3-quartos-higienopolis/venda/,3
+/imovel/149357/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/150058/apartamento-3-quartos-higienopolis/venda,0
+/imovel/150101/apartamento-1-quartos-bairro/aluguel,0
+/imovel/150218/apartamento-3-quartos-bairro/venda,0
+/imovel/150263/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/89521/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,3
+/imovel/apartamento-2-quartos-95m2-147197,3
+/imovel/apartamento-3-quartos-110m2-148073,3
+/imovel/apartamento-4-quartos-166m2-147687,3
+/imovel/apartamento-higienopolis-2-quartos-92m2-148632,3
+/imovel/apartamento-higienopolis-3-quartos-240m2-147751,3
+/imovel/apartamento-higienopolis-sao-paulo-sp-2-quartos-130m2-144899,3
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-230m2-144469,3
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-240m2-136784,3
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-244m2-132400,3
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-370m2-146237,3
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-180m2-132583,3
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-250m2-137923,3
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-260m2-120277,3
+/imovel/apartamento-jardins-sao-paulo-sp-4-quartos-367m2-137924,3
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-158m2-141365,3
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-234m2-119045,3
+/imovel/cobertura-3-quartos-376m2-147040,3
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-350m2-134307,3
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-700m2-140519,3
+/imovel/cobertura-perdizes-sao-paulo-sp-4-quartos-420m2-107422,3
+/pagina-teste-segundo-semestre-mello-imoveis,0
+/apartamento-a-venda-higienopolis-2/,1
+/apartamento-de-3-dormitorios-em-higienopolis?pagina=3,0
+/apartamento-para-alugar-pacaembu,0
+/apartamento-reformado//?pagina=20,0
+/black-friday,0
+/blog/Cotidiano/a-historia-do-edificio-domus,0
+/blog/page/2/?categoria=Cotidiano,0
+/blog/page/3/,2
+/blog/servic3a7os/centro-comercial-completo-dentro-de-higienopolis,0
+/busca/?md_finalidade=Aluguel&finalidade=Aluguel&codigo=141913&tipo%5B0%5D=&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=&listagem=lista,2
+/busca/?pagina=2,0
+/category/cotidiano/,2
+/cobertura-em-pinheiros/,2
+/cobertura-higienopolis,0
+/encontre-o-imovel-ideal-em-perdizes,0
+/imoveis-a-venda-em-higienopolis-2/,2
+/imoveis/125463/,2
+/imoveis/144772/,2
+/imovel/100940/apartamento-1-quarto-higienopolis-sao-paulo/venda,0
+/imovel/108507/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/112644/apartamento-4-quartos-higienopolis-sao-paulo/venda,2
+/imovel/119680/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/120625/apartamento-3-quartos-higienopolis/venda,0
+/imovel/125181/apartamento-3-quartos-higienopolis-sao-paulo/venda?imprimir=125181,2
+/imovel/128597/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/129827/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/129981/casa-4-quartos-pacaembu-sao-paulo/venda/,0
+/imovel/130897/casa-4-quartos-pacaembu-sao-paulo/a-venda/,2
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/132041/apartamento-3-quartos-perdizes/venda,0
+/imovel/133930/comercial-higienopolis-sao-paulo/a-venda,2
+/imovel/134851/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/135979/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/136804/apartamento-4-quartos-higienopolis/venda,0
+/imovel/138732/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/139576/cobertura-3-quartos-higienopolis-sao-paulo/a-venda,2
+/imovel/140150/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/140968/cobertura-3-quartos-perdizes/venda,0
+/imovel/141365/apartamento-4-quartos-perdizes-sao-paulo/venda,2
+/imovel/141437/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,2
+/imovel/141594/apartamento-3-quartos-higienopolis/venda,0
+/imovel/142000/casa-3-quartos-pacaembu-sao-paulo/a-venda/,2
+/imovel/142570/cobertura-5-quartos-higienopolis-sao-paulo/venda,0
+/imovel/142737/apartamento-4-quartos-higienopolis-sao-paulo/aluguel/,2
+/imovel/143074/apartamento-4-quartos-higienopolis/venda,0
+/imovel/143151/apartamento-3-quartos-higienopolis-sao-paulo/venda,2
+/imovel/143401/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/143451/apartamento-4-quartos-perdizes-sao-paulo/venda,2
+/imovel/143650/apartamento-3-quartos-higienopolis-sao-paulo/venda,0
+/imovel/143930/cobertura-4-quartos-higienopolis-sao-paulo/a-venda,2
+/imovel/143945/apartamento-3-quartos-higienopolis/venda,0
+/imovel/144381/apartamento-3-quartos-higienopolis-sao-paulo/venda,2
+/imovel/144772/casa-4-quartos-pacaembu-sao-paulo/venda/,2
+/imovel/144796/apartamento-4-quartos-higienopolis/venda,0
+/imovel/144882/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/144969/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/144992/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/145210/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/145462/casa-3-quartos-perdizes/venda,0
+/imovel/145539/apartamento-5-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/145600/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/145745/cobertura-4-quartos-higienopolis/venda,0
+/imovel/145834/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145835/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/145865/comercial-0-quartos-higienopolis/aluguel,0
+/imovel/145907/apartamento-3-quartos-higienopolis-sao-paulo/venda/,2
+/imovel/146256/apartamento-3-quartos-higienopolis/venda,0
+/imovel/146259/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/146335/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/146472/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/146531/apartamento-3-quartos-higienopolis/venda,0
+/imovel/146574/cobertura-4-quartos-higienopolis-sao-paulo/venda,2
+/imovel/146605/cobertura-5-quartos-perdizes-sao-paulo/a-venda/,2
+/imovel/146771/cobertura-4-quartos-higienopolis/a-venda/,2
+/imovel/146812/apartamento-1-quarto-higienopolis/aluguel,2
+/imovel/146913/apartamento-3-quartos-higienopolis/venda/,2
+/imovel/146919/apartamento-1-quarto-higienopolis/venda,0
+/imovel/147041/apartamento-3-quartos-higienopolis/aluguel,2
+/imovel/147048/apartamento-3-quartos-higienopolis/venda/,2
+/imovel/147104/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147178/apartamento-3-quartos-higienopolis/a-venda/,2
+/imovel/147348/apartamento-4-quartos-higienopolis/venda,0
+/imovel/147413/apartamento-43-quartos-higienopolis/a-venda/,2
+/imovel/147554/apartamento-3-quartos-higienopolis/a-venda/,2
+/imovel/147624/cobertura-4-quartos-bairro/venda,0
+/imovel/147693/apartamento-3-quartos-bairro/venda,0
+/imovel/147719/apartamento-2-quartos-higienopolis/venda,0
+/imovel/147747/apartamento-4-quartos-higienopolis/a-venda/,2
+/imovel/147765/apartamento-4-quartos-higienopolis/venda,0
+/imovel/147835/apartamento-3-quartos-higienopolis/a-venda/,2
+/imovel/147836/cobertura-3-quartos-higienopolis/venda,1
+/imovel/147944/apartamento-3-quartos-perdizes/venda,1
+/imovel/147944/apartamento-3-quartos-perdizes/venda/,2
+/imovel/148034/apartamento-3-quartos-higienopolis/venda,2
+/imovel/148087/apartamento-3-quartos-higienopolis/aluguel/,2
+/imovel/148175/apartamento-3-quartos-higienopolis/a-venda/,2
+/imovel/148184/apartamento-3-quartos-higienopolis/venda,2
+/imovel/148185/apartamento-4-quartos-higienopolis/a-venda,2
+/imovel/148212/apartamento-2-quartos-higienopolis/a-venda,2
+/imovel/148371/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148371/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/148479/apartamento-4-quartos-higienopolis/aluguel/,2
+/imovel/148598/apartamento-3-quartos-bairro/venda,0
+/imovel/148598/apartamento-3-quartos-higienopolis/a-venda/,2
+/imovel/148598/apartamento-3-quartos-higienopolis/venda/,2
+/imovel/148599/apartamento-3-quartos-higienopolis/a-venda,2
+/imovel/148602/apartamento-2-quartos-higienopolis/aluguel,2
+/imovel/148605/apartamento-2-quartos-bairro/aluguel,0
+/imovel/148611/apartamento-3-quartos-higienopolis/aluguel,2
+/imovel/148706/apartamento-3-quartos-bairro/venda,0
+/imovel/148756/apartamento-3-quartos-higienopolis/venda/,2
+/imovel/148792/apartamento-2-quartos-higienopolis/venda/,2
+/imovel/148861/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148863/apartamento-3-quartos-higienopolis/venda,2
+/imovel/148975/cobertura-2-quartos-bairro/venda,0
+/imovel/149002/apartamento-4-quartos-bairro/venda,0
+/imovel/149005/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/149093/apartamento-4-quartos-higienopolis/venda,0
+/imovel/149110/apartamento-3-quartos-bairro/venda,0
+/imovel/149112/apartamento-2-quartos-higienopolis/venda/,0
+/imovel/149241/apartamento-3-quartos-bairro/venda,0
+/imovel/149241/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149308/apartamento-3-quartos-bairro/venda,0
+/imovel/149312/apartamento-4-quartos-bairro/venda,0
+/imovel/149347/casa-comercial-0-quartos-bairro/venda,0
+/imovel/149442/apartamento-3-quartos-bairro/venda,0
+/imovel/149580/apartamento-3-quartos-bairro/venda,0
+/imovel/149734/apartamento-4-quartos-bairro/venda,0
+/imovel/149754/apartamento-4-quartos-bairro/venda,0
+/imovel/149760/apartamento-2-quartos-higienopolis/aluguel,0
+/imovel/149790/apartamento-2-quartos-higienopolis/venda,0
+/imovel/149849/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149901/apartamento-2-quartos-bairro/aluguel,0
+/imovel/149909/apartamento-1-quartos-bairro/aluguel,0
+/imovel/149922/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149969/cobertura-2-quartos-bairro/venda,0
+/imovel/150023/cobertura-4-quartos-higienopolis/venda/,0
+/imovel/150254/apartamento-3-quartos-perdizes/venda,0
+/imovel/150304/apartamento-4-quartos-bairro/venda,0
+/imovel/99662/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,2
+/imovel/apartamento-3-quartos-107m2-146755,2
+/imovel/apartamento-3-quartos-153.52m2-147020,2
+/imovel/apartamento-3-quartos-170m2-147944,2
+/imovel/apartamento-4-quartos-234m2-148426,2
+/imovel/apartamento-4-quartos-308m2-148112,2
+/imovel/apartamento-higienopolis-3-quartos-122.8m2-148596,2
+/imovel/apartamento-higienopolis-3-quartos-137m2-148087,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-136m2-144381,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-145m2-141270,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-280m2-125181,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-292.13m2-141924,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-320m2-144077,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-334m2-143402,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-350m2-82850,2
+/imovel/apartamento-higienopolis-sao-paulo-sp-5-quartos-370m2-144135,2
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-165.3m2-135035,2
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-215m2-132041,2
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-225m2-143451,2
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-240m2-132701,2
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-307m2-146220,2
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-350m2-129263,2
+/imovel/casa-pacaembu-sao-paulo-sp-3-quartos-400m2-141207,2
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-306m2-135648,2
+/imovel/cobertura-higienopolis-3-quartos-217m2-147734,2
+/imovel/comercial-higienopolis-sao-paulo-sp-142933,2
+/imovel/comercial-higienopolis-sao-paulo-sp-160m2-144748,2
+/modernismo-glamour-e-experiencia-residencial-em-higienopolis,0
+/o-charme-do-loft-um-estilo-que-une-historia-e-modernidade,0
+/pioneirismo-do-mackenzie-na-educacao-e-arquitetura,0
+/tendencias-de-luxo-no-design-de-interiores-dicas-mello-imoveis,0
+/vale-a-pena-investir-em-um-imovel-com-4-dormitorios-em-perdizes,0
+/5-vantagens-de-morar-em-um-apartamento-com-quatro-quartos-em-higienopolis/,1
+/APARTAMENTO-A-VENDA-EM-HIGIENOPOLIS.jpg-1024x683.webp,0
+/aluguel-apartamento-higienopolis/,1
+/apartamento-alto-padrao-com-suite/?pagina=7,0
+/apartamento-alto-padrao-pinheiros/,1
+/apartamento-para-alugar-em-higienopolis/,1
+/apartamento-para-alugar-pacaembu/,1
+/apartamentos-de-luxo,0
+/apartamentos-de-luxo/,1
+/apartamentos-venda,0
+/blog/page/4/,1
+/blog/page/5/,1
+/blog/page/5/?cat=Sem+categoria,0
+/blog/page/5/?cat=dicas+para+comprar+casa,0
+/busca/?finalidade=Venda&codigo=143401&perfil%5B0%5D=Perfil&AreaPrivativa%5B0%5D=&AreaPrivativa%5B1%5D=&ordenar=codigo,1
+/busca?Anoscinquentasessenta=Sim,0
+/casa-alto-padrao-em-condominio,0
+/casa-alto-padrao-em-condominio/,1
+/casas-alto-padrao-em-sao-paulo/,1
+/category/arquitetura/,1
+/cobertura-em-pinheiros,0
+/imoveis/129384/,1
+/imoveis/143278/,1
+/imoveis/145544/,0
+/imovel-de-luxo/,1
+/imovel-em-perdizes,0
+/imovel/102695/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/103112/cobertura-4-quartos-perdizes-sao-paulo/a-venda,1
+/imovel/106132/cobertura-7-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/106502/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/113106/casa-4-quartos-pacaembu-sao-paulo/a-venda,1
+/imovel/114010/apartamento-4-quartos-perdizes/venda,0
+/imovel/120843/apartamento-4-quartos-higienopolis-sao-paulo?imprimir=120843,1
+/imovel/121202/apartamento-4-quartos-jardins-sao-paulo/a-venda/,1
+/imovel/121202/apartamento-4-quartos-jardins-sao-paulo/venda,1
+/imovel/124834/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/125115/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/125982/cobertura-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/128802/apartamento-4-quartos-higienopolis-sao-paulo/aluguel,1
+/imovel/129332/casa-5-quartos-pacaembu-sao-paulo/a-venda/,1
+/imovel/130208/apartamento-3-quartos-perdizes-sao-paulo/a-venda,1
+/imovel/130208/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/venda,0
+/imovel/132041/apartamento-3-quartos-perdizes-sao-paulo/venda/,1
+/imovel/132583/apartamento-4-quartos-jardins-sao-paulo/a-venda/,1
+/imovel/132699/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/132701/apartamento-4-quartos-perdizes/venda,0
+/imovel/132792/apartamento-4-quartos-perdizes/venda,0
+/imovel/132851/apartamento-4-quartos-higienopolis/venda,0
+/imovel/133930/comercial-higienopolis-sao-paulo/venda,1
+/imovel/136275/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/136308/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/136367/apartamento-3-quartos-higienopolis-sao-paulo/venda?imprimir=136367,1
+/imovel/136561/casa-3-quartos-pacaembu-sao-paulo/venda/,1
+/imovel/136803/apartamento-4-quartos-higienopolis/venda,0
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/136990/apartamento-4-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/137446/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/137446/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/137923/apartamento-4-quartos-jardins-sao-paulo/a-venda/,0
+/imovel/137963/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/139576/cobertura-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/139946/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/140191/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/140334/apartamento-3-quartos-perdizes-sao-paulo/a-venda,1
+/imovel/140610/apartamento-4-quartos-higienopolis/venda,0
+/imovel/140874/apartamento-3-quartos-higienopolis-sao-paulo/aluguel/,1
+/imovel/140968/cobertura-3-quartos-perdizes-sao-paulo/a-venda,1
+/imovel/141297/apartamento-4-quartos-higienopolis-sao-paulo/a-venda/,0
+/imovel/141352/apartamento-3-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/141365/apartamento-4-quartos-perdizes-sao-paulo/venda?imprimir=141365,1
+/imovel/141514/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/141515/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/141515/apartamento-3-quartos-higienopolis/venda,0
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/141594/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/141636/casa-4-quartos-pacaembu/venda,0
+/imovel/141637/casa-4-quartos-pacaembu-sao-paulo/aluguel/,1
+/imovel/141684/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/141730/apartamento-4-quartos-higienopolis-sao-paulo/venda,0
+/imovel/141921/apartamento-4-quartos-higienopolis/venda,0
+/imovel/141924/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/141924/apartamento-4-quartos-higienopolis/venda,0
+/imovel/142005/apartamento-4-quartos-perdizes-sao-paulo/venda?imprimir=142005,1
+/imovel/142415/apartamento-4-quartos-higienopolis-sao-paulo/a-venda,1
+/imovel/142570/cobertura-5-quartos-higienopolis/venda,0
+/imovel/142582/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/142582/apartamento-3-quartos-perdizes/venda,0
+/imovel/142751/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/143057/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/143151/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/143250/apartamento-4-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/143347/apartamento-2-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/143349/apartamento-3-quartos-higienopolis/venda,0
+/imovel/143791/apartamento-3-quartos-higienopolis/venda,0
+/imovel/144065/cobertura-4-quartos-higienopolis/venda,0
+/imovel/144130/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/144271/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/144320/apartamento-4-quartos-higienopolis-sao-paulo/venda/,0
+/imovel/144333/apartamento-3-quartos-higienopolis/venda,0
+/imovel/144378/apartamento-4-quartos-higienopolis-sao-paulo/venda,1
+/imovel/144469/apartamento-4-quartos-higienopolis/venda,0
+/imovel/144748/comercial-higienopolis-sao-paulo/a-venda/,0
+/imovel/144873/apartamento-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/144882/apartamento-3-quartos-perdizes/venda,0
+/imovel/144916/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/144992/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/145086/apartamento-4-quartos-higienopolis/venda,0
+/imovel/145103/cobertura-5-quartos-higienopolis-sao-paulo/venda,1
+/imovel/145142/cobertura-5-quartos-higienopolis-sao-paulo/aluguel,0
+/imovel/145196/apartamento-4-quartos-perdizes/venda,0
+/imovel/145198/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145201/apartamento-3-quartos-higienopolis/venda,0
+/imovel/145210/apartamento-3-quartos-higienopolis-sao-paulo/aluguel,1
+/imovel/145447/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/145544/cobertura-2-quartos-higienopolis-sao-paulo/venda,0
+/imovel/145811/apartamento-1-quartos-jardins/venda,0
+/imovel/145834/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/145836/apartamento-4-quartos-higienopolis-sao-paulo/venda,1
+/imovel/145856/casa-3-quartos-perdizes-sao-paulo/a-venda/,1
+/imovel/145865/comercial-higienopolis-sao-paulo/aluguel/,1
+/imovel/146083/apartamento-4-quartos-higienopolis/venda,0
+/imovel/146196/apartamento-2-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/146210/casa-3-quartos-pacaembu-sao-paulo/a-venda/,1
+/imovel/146259/apartamento-3-quartos-perdizes/venda,0
+/imovel/146266/apartamento-3-quartos-higienopolis-sao-paulo/a-venda,0
+/imovel/146336/apartamento-1-quarto-higienopolis-sao-paulo/a-venda,1
+/imovel/146425/apartamento-3-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/146472/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/146509/apartamento-3-quartos-higienopolis-sao-paulo/venda,1
+/imovel/146639/casa-3-quartos-higienopolis/a-venda,1
+/imovel/146751/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/146896/apartamento-4-quartos-higienopolis/venda,1
+/imovel/146903/apartamento-4-quartos-higienopolis/venda,0
+/imovel/146909/apartamento-3-quartos-higienopolis/venda,0
+/imovel/146913/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/146954/cobertura-3-quartos-higienopolis/venda/,1
+/imovel/146966/apartamento-2-quartos-bairro/venda,0
+/imovel/146966/apartamento-2-quartos-higienopolis/venda,0
+/imovel/147116/apartamento-3-quartos-perdizes/venda,1
+/imovel/147133/apartamento-3-quartos-consolacao/a-venda,1
+/imovel/147148/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/147161/comercial-0-quartos-bairro/venda,0
+/imovel/147161/comercial-perdizes/venda/,0
+/imovel/147294/apartamento-4-quartos-bairro/venda,0
+/imovel/147350/apartamento-1-quarto-santa-cecilia/a-venda,1
+/imovel/147446/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147536/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/147554/apartamento-3-quartos-bairro/venda,0
+/imovel/147554/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/147599/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/147613/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/147635/apartamento-3-quartos-higienopolis/venda,0
+/imovel/147734/cobertura-3-quartos-higienopolis/aluguel/,1
+/imovel/147750/apartamento-4-quartos-higienopolis/venda,1
+/imovel/147758/cobertura-3-quartos-higienopolis/venda/,1
+/imovel/147759/apartamento-3-quartos-higienopolis/venda,1
+/imovel/147828/cobertura-higienopolis/a-venda,1
+/imovel/147835/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/147931/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148071/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/148095/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148112/apartamento-4-quartos-higienopolis/a-venda/,1
+/imovel/148112/apartamento-4-quartos-higienopolis/venda/,1
+/imovel/148171/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/148180/cobertura-4-quartos-higienopolis/venda,1
+/imovel/148184/apartamento-3-quartos-higienopolis/a-venda,1
+/imovel/148185/apartamento-4-quartos-higienopolis/venda/,1
+/imovel/148196/apartamento-2-quartos-higienopolis/a-venda/,1
+/imovel/148196/apartamento-2-quartos-higienopolis/venda/,0
+/imovel/148197/apartamento-4-quartos-bairro/venda,0
+/imovel/148227/apartamento-4-quartos-higienopolis/a-venda,0
+/imovel/148249/apartamento-4-quartos-higienopolis/venda,0
+/imovel/148302/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/148357/apartamento-4-quartos-higienopolis/venda,0
+/imovel/148358/apartamento-3-quartos-bairro/venda,0
+/imovel/148363/apartamento-3-quartos-higienopolis/a-venda,1
+/imovel/148371/apartamento-3-quartos-higienopolis/a-venda,1
+/imovel/148382/apartamento-4-quartos-higienopolis/venda/,1
+/imovel/148426/apartamento-4-quartos-higienopolis/venda/,1
+/imovel/148430/apartamento-2-quartos-higienopolis/aluguel/,1
+/imovel/148455/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/148455/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148461/apartamento-3-quartos-higienopolis/venda,1
+/imovel/148474/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/148507/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148532/apartamento-3-quartos-higienopolis/a-venda/,1
+/imovel/148532/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148534/apartamento-4-quartos-higienopolis/venda,0
+/imovel/148535/apartamento-3-quartos-higienopolis/a-venda,1
+/imovel/148596/apartamento-3-quartos-higienopolis/aluguel,1
+/imovel/148596/apartamento-3-quartos-higienopolis/aluguel/,1
+/imovel/148623/apartamento-3-quartos-higienopolis/a-venda,1
+/imovel/148626/apartamento-1-quarto-higienopolis/a-venda/,1
+/imovel/148629/apartamento-3-quartos-higienopolis/venda,0
+/imovel/148654/apartamento-2-quartos-higienopolis/venda/,1
+/imovel/148767/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/148777/apartamento-3-quartos-higienopolis/venda/,1
+/imovel/148820/apartamento-4-quartos-higienopolis/venda,1
+/imovel/148842/apartamento-2-quartos-higienopolis/venda,1
+/imovel/148901/apartamento-2-quartos-higienopolis/aluguel,1
+/imovel/148976/apartamento-1-quarto-perdizes/aluguel,1
+/imovel/148993/apartamento-2-quartos-higienopolis/venda,0
+/imovel/149032/apartamento-3-quartos-higienopolis/venda,1
+/imovel/149110/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149134/apartamento-4-quartos-higienopolis/venda,1
+/imovel/149178/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/149178/apartamento-3-quartos-higienopolis/aluguel/,0
+/imovel/149267/apartamento-2-quartos-bairro/venda,0
+/imovel/149288/apartamento-34-quartos-jardins/venda,0
+/imovel/149333/casa-comercial-0-quartos-bairro/venda,0
+/imovel/149386/apartamento-4-quartos-bairro/venda,0
+/imovel/149408/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/149610/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149652/apartamento-2-quartos-higienopolis/aluguel,0
+/imovel/149670/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149697/apartamento-2-quartos-higienopolis/aluguel,0
+/imovel/149785/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149798/cobertura-4-quartos-bairro/aluguel,0
+/imovel/149798/cobertura-4-quartos-higienopolis/aluguel,0
+/imovel/149884/apartamento-3-quartos-bairro/venda,0
+/imovel/149889/apartamento-4-quartos-higienopolis/aluguel,0
+/imovel/149897/cobertura-3-quartos-bairro/venda,0
+/imovel/149900/apartamento-2-quartos-bairro/venda,0
+/imovel/149968/apartamento-3-quartos-bairro/venda,0
+/imovel/149968/apartamento-3-quartos-higienopolis/venda,0
+/imovel/149982/apartamento-3-quartos-higienopolis/venda,0
+/imovel/150010/apartamento-3-quartos-bairro/venda,0
+/imovel/150028/apartamento-3-quartos-bairro/venda,0
+/imovel/150046/apartamento-3-quartos-bairro/venda,0
+/imovel/150075/apartamento-3-quartos-higienopolis/venda/,0
+/imovel/150084/apartamento-4-quartos-perdizes/venda,0
+/imovel/150125/apartamento-3-quartos-higienopolis/aluguel,0
+/imovel/150138/apartamento-4-quartos-bairro/aluguel,0
+/imovel/150254/apartamento-3-quartos-bairro/venda,0
+/imovel/19301/apartamento-3-quartos-higienopolis-sao-paulo/a-venda/,1
+/imovel/93626/comercial-4-quartos-higienopolis-sao-paulo/venda/,1
+/imovel/apartamento-3-quartos-108m2-146673,1
+/imovel/apartamento-3-quartos-125m2-147410,1
+/imovel/apartamento-3-quartos-126m2-148733,1
+/imovel/apartamento-3-quartos-130m2-147035,1
+/imovel/apartamento-3-quartos-156m2-147148,1
+/imovel/apartamento-3-quartos-208m2-148328,1
+/imovel/apartamento-3-quartos-230m2-148249,1
+/imovel/apartamento-3-quartos-240m2-148071,1
+/imovel/apartamento-4-quartos-230m2-146654,1
+/imovel/apartamento-4-quartos-318m2-147924,1
+/imovel/apartamento-higienopolis-2-quartos-112m2-147298,1
+/imovel/apartamento-higienopolis-3-quartos-150m2-148079,1
+/imovel/apartamento-higienopolis-3-quartos-180m2-147614,1
+/imovel/apartamento-higienopolis-3-quartos-180m2-148098,1
+/imovel/apartamento-higienopolis-3-quartos-269m2-146832,1
+/imovel/apartamento-higienopolis-3-quartos-335m2-147727,1
+/imovel/apartamento-higienopolis-4-quartos-308m2-148112,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-104m2-145604,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-168m2-94677,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-190m2-136308,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-192.5m2-145834,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-200m2-145211,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-3-quartos-200m2-145262,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-202m2-120843,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-245m2-141913,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-260m2-113750,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-108507,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-280m2-144378,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-424m2-89521,1
+/imovel/apartamento-higienopolis-sao-paulo-sp-4-quartos-500m2-140194,1
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-150m2-141448,1
+/imovel/apartamento-jardins-sao-paulo-sp-3-quartos-182m2-134181,1
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-104m2-132107,1
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-115m2-140334,1
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-122.73m2-142751,1
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-140353,1
+/imovel/apartamento-perdizes-sao-paulo-sp-3-quartos-141003,1
+/imovel/apartamento-perdizes-sao-paulo-sp-4-quartos-350m2-146606,1
+/imovel/apartamento/150122,0
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-320m2-129412,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-350m2-130897,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-365m2-141636,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-447m2-113106,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-500m2-137722,1
+/imovel/casa-pacaembu-sao-paulo-sp-4-quartos-600m2-125939,1
+/imovel/cobertura-3-quartos-180m2-147836,1
+/imovel/cobertura-4-quartos-320m2-147670,1
+/imovel/cobertura-higienopolis-3-quartos-125m2-147758,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-180m2-146409,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-240.12m2-146431,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-3-quartos-320m2-146344,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-360m2-93625,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-4-quartos-466m2-144065,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-5-quartos-1200m2-145103,1
+/imovel/cobertura-higienopolis-sao-paulo-sp-5-quartos-460m2-142570,1
+/sao-paulo-sob-um-novo-angulo-descubra-as-vantagens-de-comprar-uma-cobertura-em-sao-paulo,0
+/vale-a-pena-investir-em-um-imovel-com-4-dormitorios-em-perdizes/,1
+/varanda-gourmet-apartamento,0
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Consulta de Pesquisa orgânica do Google,Cliques orgânicos da Pesquisa Google
+mello imoveis,1371
+mello imoveis higienopolis,273
+mello imóveis,176
+melo imoveis,157
+mello imobiliária,111
+melloimoveis,54
+imobiliaria higienopolis,78
+apartamento higienopolis,48
+mello imóveis higienópolis,104
+melo imobiliária,65
+mello imobiliaria,49
+imobiliaria mello,24
+imobiliarias higienopolis,34
+mello,48
+imoveis higienopolis,18
+melo imóveis,16
+imobiliária mello campo bom,12
+apartamento para alugar em higienopolis,11
+apartamento para alugar higienopolis,7
+apartamento a venda higienopolis,24
+cobertura higienopolis,5
+artacho jurado,6
+imobiliária higienópolis,23
+imobiliária melo,13
+edificio prudencia,15
+imobiliaria higienopolis sao paulo,12
+mello.imoveis,5
+apartamentos higienopolis,14
+apartamento em higienopolis,9
+imobiliária mello,15
+penthouse,8
+aluguel apartamento higienopolis,9
+imobiliaria em higienopolis,9
+aluguel higienopolis,8
+artacho jurado higienopolis,14
+alugar apartamento higienopolis,5
+apartamentos em higienopolis,9
+imobiliaria em higienopolis sp,22
+imobiliária higienopolis,10
+imobiliarias em higienopolis,7
+cobertura perdizes,8
+imobiliaria melo,13
+apartamento aluguel higienopolis,5
+apartamento venda higienopolis,11
+edificio domus,5
+apartamento alugar higienopolis,4
+apartamentos a venda em higienopolis,8
+mello moveis,17
+apartamento perdizes,11
+apto higienopolis,8
+melo imobiliaria,9
+cobertura em higienopolis,3
+apartamento a venda higienópolis sp,4
+comprar apartamento higienopolis,6
+imobiliária higienópolis sp aluguel,5
+imobiliária mello imóveis,8
+imobiliárias em higienopolis sp,0
+mello imóveis campo bom,5
+meloimoveis,8
+apartamento higienopolis a venda,13
+apartamentos a venda em higienopolis sp,9
+david libeskind,7
+david libeskind higienopolis,13
+edificio apracs,13
+edifício lausanne higienópolis,7
+apartamento a venda perdizes,8
+apartamento higienopolis comprar,3
+edificio itamarati higienopolis,11
+edifício prudência,1
+apartamento a venda em higienopolis,5
+apartamento higienopolis aluguel,4
+apartamento higienópolis,5
+apartamentos a venda higienopolis,6
+imoveis em higienopolis,2
+lucjan korngold,8
+apartamento a venda em higienópolis sp,6
+apartamento higienopolis venda,5
+apartamentos para alugar higienopolis,4
+casas a venda pacaembu,3
+cobertura em perdizes,5
+franz heep,5
+predio artacho jurado higienopolis,3
+apartamento a venda em higienópolis,3
+apartamento em higienópolis,3
+apartamentos a venda em perdizes,3
+apto venda higienopolis,5
+edificio lausanne,2
+edifício prudência planta,0
+imagens de mello imóveis,0
+aluguel em higienopolis,5
+apartamento a venda em perdizes,3
+apartamento de alto padrão em são paulo,1
+apracs,7
+apracs higienopolis,7
+artacho jurado predios,5
+cobertura a venda em perdizes,5
+edificio prudencia higienopolis,4
+higienópolis apartamento,2
+imobiliaria higienópolis,7
+imobiliarias higienopolis sp,7
+imoveis higienopolis sp,4
+penthouses,5
+predios iconicos higienopolis,0
+victor reif,3
+alugar higienopolis,3
+apartamento artacho jurado,1
+apartamento higienópolis 3 quartos,1
+apartamento para reformar,3
+apartamento reformado,3
+apartamento venda higienopolis sp,0
+apartamentos para alugar em higienopolis,1
+apto em higienopolis,2
+apto para alugar higienopolis,2
+casas a venda no pacaembu,2
+edificio domus higienopolis,1
+edificio louveira higienopolis,2
+franz heep higienopolis,6
+imagens de colégio sion,0
+imobiliaria,1
+imobiliária,0
+mello corretor de imóveis,1
+penthouse apartamento,0
+apartamento comprar higienopolis,3
+apartamento em higienópolis sp,4
+apartamento para alugar em higienópolis sp,3
+apartamento para comprar higienopolis,4
+apartamentos para alugar em higienópolis,3
+apartamentos reformados a venda,5
+apto a venda higienopolis,2
+baronesa de itu,2
+cobertura a venda perdizes,2
+edifício prudencia,3
+aluguel higienópolis sp,2
+apartamento alto padrão,1
+apartamento alto padrão são paulo,1
+apartamento em perdizes,4
+apartamento higienopolis alugar,2
+apartamento higienópolis sp,3
+apartamento higienópolis venda,2
+apartamento para alugar em higienópolis,0
+apartamento reformado a venda,1
+apartamentos alto padrao sao paulo,1
+apartamentos em perdizes para comprar,4
+apartamentos para alugar em higienopolis sao paulo,2
+casa a venda no pacaembu,1
+casa a venda pacaembu,3
+casas no pacaembu,1
+edificio lausanne venda,4
+edifício domus,2
+higienopolis imoveis,2
+imagens de edifício prudência,0
+imobiliaria perdizes,2
+imoveis perdizes,2
+alugar apartamento em higienopolis,0
+alugar apartamento higienopolis sp,3
+aluguel apartamento higienopolis sao paulo,0
+apartamento a venda higienopolis sp,0
+apartamento alto padrao sao paulo,0
+apartamento em perdizes para comprar,2
+apartamento locacao higienopolis sp,3
+apartamento venda perdizes,2
+apartamentos a venda higienopolis sp,3
+apartamentos higienopolis aluguel,1
+apto higienopolis alugar,2
+apto perdizes,1
+artacho higienopolis,3
+avenida angelica sp,1
+casa venda pacaembu,3
+casas à venda em pacaembu interior de sp,2
+comprar apartamento higienopolis sp,3
+comprar apartamento perdizes,1
+edificio kumpera,3
+edificio nobel higienopolis,1
+edificio prudencia planta,0
+edificio prudencia sao paulo,0
+estruturas projetadas por franz heep,0
+franz heep predios,3
+imagens de edifício domus,0
+imobiliaria higienopolis sp,3
+imobiliaria sao paulo,0
+imobiliarias em sao paulo,1
+imobiliária melo imóveis,2
+imobiliária perto de mim,2
+imoveis em perdizes,2
+imóveis higienópolis,0
+kumpera,3
+melo imoveis campo bom,3
+obras modernistas arquitetura,1
+venda apartamento higienopolis,2
+aluguel apartamento higienopolis sp,2
+aluguel apto higienopolis,1
+aluguel higienopolis sao paulo,2
+aluguel higienópolis,1
+apartamento 3 quartos higienopolis,2
+apartamento a venda em perdizes sp,2
+apartamento alugar higienopolis sao paulo,0
+apartamento de luxo em sp preço,0
+apartamento de luxo em são paulo,0
+apartamento em higienopolis a venda,1
+apartamento higienopolis sao paulo,0
+apartamento higienópolis sp aluguel,0
+apartamento luxo são paulo,0
+apartamento para alugar higienópolis,0
+apartamento para alugar higienópolis sp,1
+apartamento para reforma,2
+apartamento perdizes a venda,2
+apartamento perdizes aluguel,2
+apartamento perdizes comprar,1
+apartamento retrofit sp,1
+apartamento venda higienópolis,1
+apartamentos a venda perdizes,1
+apartamentos alugar higienopolis,1
+apartamentos de luxo em são paulo,0
+apartamentos em higienópolis,1
+apartamentos em higienópolis para alugar,1
+apartamentos higienopolis comprar,2
+apto a venda em higienopolis sp,1
+apto a venda em perdizes,2
+apto a venda em perdizes sp,2
+apto em perdizes,1
+apto perdizes comprar,1
+arquiteto artacho,0
+arquitetura moderna brasileira,0
+artaxo jurado,0
+avenida angélica,0
+casa estilo modernista,0
+casas a venda pacaembu sp,0
+casas modernistas brasileiras,0
+comprar casa pacaembu,2
+edificio apracs higienopolis,2
+edificio lausanne sao paulo,0
+edificio nobel,1
+edificio prudencia rino levi,0
+edifício lausanne,1
+edifício louveira,2
+edifício prudência photos,0
+higienopolis,1
+higienopolis apartamento venda,2
+higienopolis apartamentos,1
+higienopolis imobiliaria,0
+higienópolis imobiliária,2
+imobiliária perdizes aluguel,2
+imobiliária são paulo,1
+loft o que é,2
+pacaembu,0
+parque das hortênsias artacho jurado,0
+pent house,0
+penthhouse,0
+perdizes apartamento venda,2
+predios higienopolis,1
+vilanova artigas obras,0
+adolf franz heep,0
+alugar apto higienopolis,1
+aluguel apartamento higienópolis,0
+aluguel apartamento perdizes,1
+aluguel de apartamento em higienopolis sp,1
+aluguel em higienópolis,0
+aluguel em higienópolis sp,1
+aluguel em perdizes,1
+aluguel higienopolis sp,0
+apartamento 3 dormitorios,1
+apartamento 3 dormitorios higienopolis,0
+apartamento 4 dormitórios em perdizes,1
+apartamento a venda em higienopolis sp,1
+apartamento alto padrao,1
+apartamento alto padrão perdizes,0
+apartamento aluguel perdizes,1
+apartamento anos 60,0
+apartamento de alto padrão,0
+apartamento de luxo a venda em são paulo,0
+apartamento de luxo em sp,0
+apartamento de luxo sp,0
+apartamento de luxo são paulo,0
+apartamento de luxo são paulo à venda,0
+apartamento em higienopolis alugar,1
+apartamento em higienopolis venda,1
+apartamento em higienópolis para alugar,1
+apartamento higienopolis sp,1
+apartamento nas perdizes,0
+apartamento no higienopolis,1
+apartamento para alugar em higienopolis sp,1
+apartamento para alugar em perdizes,1
+apartamento para comprar perdizes,1
+apartamento penthouse,0
+apartamento perdizes alugar,1
+apartamento perdizes sao paulo,0
+apartamento perdizes venda,0
+apartamento pronto para morar em perdizes,1
+apartamento sao paulo higienopolis,0
+apartamento venda higienopolis sao paulo,1
+apartamento venda perdizes sp,1
+apartamentos a venda em higienópolis sp,1
+apartamentos a venda em perdizes sp,1
+apartamentos a venda higienopolis sao paulo,1
+apartamentos a venda perdizes sp,1
+apartamentos alto padrao,1
+apartamentos de alto padrão em são paulo,1
+apartamentos de luxo em sao paulo,0
+apartamentos de luxo em sp,0
+apartamentos de luxo são paulo,0
+apartamentos em perdizes,1
+apartamentos higienópolis aluguel,1
+apartamentos para alugar são paulo,0
+apartamentos para reformar,0
+apartamentos perdizes,0
+apartamentos perdizes aluguel,1
+apartamentos reformados,0
+apto a venda higienopolis são paulo,1
+apto a venda perdizes,1
+apto alugar higienopolis,0
+apto higienopolis venda,1
+apto para alugar em higienopolis,1
+aptos a venda higienopolis,0
+arquitetos modernistas brasileiros,0
+arquitetos modernos brasileiros,0
+arquitetura moderna brasileira obras,0
+arquitetura moderna exemplos,0
+artacho,1
+artacho jurado prédios,1
+artigas arquiteto,0
+av higienopolis 578,1
+avaliação valor imovel,1
+avenida higienopolis 578,1
+avenida higienópolis 578,1
+bairro higienopolis,1
+barao de itu,0
+casa a venda pacaembu sp,0
+casa pacaembu,1
+casa pacaembu valor,0
+casa pacaembu venda,1
+casa para alugar em higienópolis,0
+casas a venda no pacaembu sp,1
+casas do pacaembu,1
+casas modernistas,0
+casas pacaembu,1
+casas pacaembu reformadas,0
+casas para alugar em higienópolis,0
+casas para alugar higienópolis,1
+cobertura a venda em sp,1
+cobertura higienopolis sao paulo,1
+colegio rio branco,0
+colegio rio branco sp,0
+colégio rio branco cotia,0
+colégio sion,0
+com charme,1
+comprar apartamento em higienopolis,0
+comprar apartamento higienópolis,1
+comprar apartamento são paulo,0
+comprar apto higienopolis,1
+conceito loft,0
+condomínio do edifício apracs,1
+condomínio do edifício prudência,0
+condomínio do edifício residencial lausanne,1
+corretora de imoveis,0
+d melo imoveis,0
+daniel libeskind obras,1
+david libeskind obras,1
+de mello imoveis,0
+domus edificio,0
+domus historia,1
+ed itamaraty higienopolis,1
+ed.prudência,1
+edificio artacho jurado,0
+edificio bolo de noiva,0
+edificio diana higienopolis,0
+edificio itamarati,1
+edificio lausanne higienopolis,0
+edificio louveira apartamento,1
+edificio prudence,1
+edifício domus são paulo,0
+edifício itamarati,1
+edifício prudência venda,0
+empreendimento alto padrão,1
+estilo modernista,0
+franz heep obras,1
+higienopolis aluguel,1
+higienopolis apartamento,0
+higienópolis,1
+higienópolis aluguel,1
+higienópolis apartamento aluguel,1
+higienópolis mapa,1
+imagens de augusta e mello imóveis,0
+imobili,1
+imobiliaria alto padrao sao paulo,1
+imobiliaria em perdizes,1
+imobiliaria em sao paulo,0
+imobiliaria mello campo bom,0
+imobiliaria pacaembu,1
+imobiliaria perto de mim,0
+imobiliaria pinheiros,1
+imobiliaria sao paulo higienopolis,1
+imobiliarias,0
+imobiliarias em sp,0
+imobiliária augusta e mello,0
+imobiliária m boi mirim piraporinha,0
+imobiliária pacaembu,1
+imobiliária pacaembu sp,0
+imobiliária perdizes,1
+imobiliárias em perdizes,1
+imobiliárias sp,0
+imoveis a venda higienopolis sp,0
+imoveis alto padrão,1
+imoveis em higienopolis sp,1
+imoveis em sao paulo,0
+imoveis para alugar higienopolis,0
+imoveis sao paulo,0
+imovela,1
+imoves,0
+imóveis em perdizes,0
+kitnet presidente prudente,1
+leilao imoveis higienopolis,0
+libeskind,1
+locação higienopolis,0
+loft modular,1
+mapa,1
+marquesa de itu,0
+melhores imobiliárias de sp,0
+mello móveis,1
+melo imob,0
+o q e loft,1
+o que é apartamento penthouses,0
+o que é lofts,1
+o que é penthouse,0
+o que é penthouse?,0
+o que é um loft,1
+obras arquitetônicas brasileiras,0
+oq e loft,1
+pacaembu bairro sp,0
+palacete higienópolis,1
+panthouse,0
+pent haouse,1
+penthose,1
+perdizes aluguel,1
+perdizes apartamento,0
+petnhouse,0
+predio artacho jurado,1
+predio bolo de noiva,1
+predio higienopolis,1
+predios artacho jurado,1
+predios de artacho jurado,1
+"qual o metrô mais próximo da avenida angélica, 1045",0
+rino levi causa da morte,0
+ultimo andar de um predio,0
+
+# Data de início: 20250101
+# Data de término: 20250429
+Consulta de Pesquisa orgânica do Google,Cliques orgânicos da Pesquisa Google
+mello imoveis,1089
+mello imoveis higienopolis,199
+mello imóveis,126
+melo imoveis,88
+mello imobiliária,111
+melloimoveis,121
+imobiliaria higienopolis,69
+apartamento higienopolis,65
+mello imóveis higienópolis,0
+melo imobiliária,39
+mello imobiliaria,37
+imobiliaria mello,39
+imobiliarias higienopolis,25
+mello,1
+imoveis higienopolis,25
+melo imóveis,25
+imobiliária mello campo bom,27
+apartamento para alugar em higienopolis,27
+apartamento para alugar higienopolis,31
+apartamento a venda higienopolis,13
+cobertura higienopolis,32
+artacho jurado,30
+imobiliária higienópolis,12
+imobiliária melo,22
+edificio prudencia,18
+imobiliaria higienopolis sao paulo,19
+mello.imoveis,26
+apartamentos higienopolis,15
+apartamento em higienopolis,19
+imobiliária mello,12
+penthouse,19
+aluguel apartamento higienopolis,17
+imobiliaria em higienopolis,16
+aluguel higienopolis,16
+artacho jurado higienopolis,10
+alugar apartamento higienopolis,18
+apartamentos em higienopolis,13
+imobiliaria em higienopolis sp,0
+imobiliária higienopolis,11
+imobiliarias em higienopolis,13
+cobertura perdizes,11
+imobiliaria melo,6
+apartamento aluguel higienopolis,13
+apartamento venda higienopolis,7
+edificio domus,13
+apartamento alugar higienopolis,13
+apartamentos a venda em higienopolis,9
+mello moveis,0
+apartamento perdizes,5
+apto higienopolis,8
+melo imobiliaria,7
+cobertura em higienopolis,12
+apartamento a venda higienópolis sp,10
+comprar apartamento higienopolis,8
+imobiliária higienópolis sp aluguel,9
+imobiliária mello imóveis,6
+imobiliárias em higienopolis sp,14
+mello imóveis campo bom,9
+meloimoveis,6
+apartamento higienopolis a venda,0
+apartamentos a venda em higienopolis sp,4
+david libeskind,6
+david libeskind higienopolis,0
+edificio apracs,0
+edifício lausanne higienópolis,5
+apartamento a venda perdizes,3
+apartamento higienopolis comprar,8
+edificio itamarati higienopolis,0
+edifício prudência,10
+apartamento a venda em higienopolis,5
+apartamento higienopolis aluguel,6
+apartamento higienópolis,5
+apartamentos a venda higienopolis,4
+imoveis em higienopolis,8
+lucjan korngold,2
+apartamento a venda em higienópolis sp,3
+apartamento higienopolis venda,4
+apartamentos para alugar higienopolis,5
+casas a venda pacaembu,6
+cobertura em perdizes,4
+franz heep,4
+predio artacho jurado higienopolis,6
+apartamento a venda em higienópolis,5
+apartamento em higienópolis,5
+apartamentos a venda em perdizes,5
+apto venda higienopolis,3
+edificio lausanne,6
+edifício prudência planta,8
+imagens de mello imóveis,8
+aluguel em higienopolis,2
+apartamento a venda em perdizes,4
+apartamento de alto padrão em são paulo,6
+apracs,0
+apracs higienopolis,0
+artacho jurado predios,2
+cobertura a venda em perdizes,2
+edificio prudencia higienopolis,3
+higienópolis apartamento,5
+imobiliaria higienópolis,0
+imobiliarias higienopolis sp,0
+imoveis higienopolis sp,3
+penthouses,2
+predios iconicos higienopolis,7
+victor reif,4
+alugar higienopolis,3
+apartamento artacho jurado,5
+apartamento higienópolis 3 quartos,5
+apartamento para reformar,3
+apartamento reformado,3
+apartamento venda higienopolis sp,6
+apartamentos para alugar em higienopolis,5
+apto em higienopolis,4
+apto para alugar higienopolis,4
+casas a venda no pacaembu,4
+edificio domus higienopolis,5
+edificio louveira higienopolis,4
+franz heep higienopolis,0
+imagens de colégio sion,6
+imobiliaria,5
+imobiliária,6
+mello corretor de imóveis,5
+penthouse apartamento,6
+apartamento comprar higienopolis,2
+apartamento em higienópolis sp,1
+apartamento para alugar em higienópolis sp,2
+apartamento para comprar higienopolis,1
+apartamentos para alugar em higienópolis,2
+apartamentos reformados a venda,0
+apto a venda higienopolis,3
+baronesa de itu,3
+cobertura a venda perdizes,3
+edifício prudencia,2
+aluguel higienópolis sp,2
+apartamento alto padrão,3
+apartamento alto padrão são paulo,3
+apartamento em perdizes,0
+apartamento higienopolis alugar,2
+apartamento higienópolis sp,1
+apartamento higienópolis venda,2
+apartamento para alugar em higienópolis,4
+apartamento reformado a venda,3
+apartamentos alto padrao sao paulo,3
+apartamentos em perdizes para comprar,0
+apartamentos para alugar em higienopolis sao paulo,2
+casa a venda no pacaembu,3
+casa a venda pacaembu,1
+casas no pacaembu,3
+edificio lausanne venda,0
+edifício domus,2
+higienopolis imoveis,2
+imagens de edifício prudência,4
+imobiliaria perdizes,2
+imoveis perdizes,2
+alugar apartamento em higienopolis,3
+alugar apartamento higienopolis sp,0
+aluguel apartamento higienopolis sao paulo,3
+apartamento a venda higienopolis sp,3
+apartamento alto padrao sao paulo,3
+apartamento em perdizes para comprar,1
+apartamento locacao higienopolis sp,0
+apartamento venda perdizes,1
+apartamentos a venda higienopolis sp,0
+apartamentos higienopolis aluguel,2
+apto higienopolis alugar,1
+apto perdizes,2
+artacho higienopolis,0
+avenida angelica sp,2
+casa venda pacaembu,0
+casas à venda em pacaembu interior de sp,1
+comprar apartamento higienopolis sp,0
+comprar apartamento perdizes,2
+edificio kumpera,0
+edificio nobel higienopolis,2
+edificio prudencia planta,3
+edificio prudencia sao paulo,3
+estruturas projetadas por franz heep,3
+franz heep predios,0
+imagens de edifício domus,3
+imobiliaria higienopolis sp,0
+imobiliaria sao paulo,3
+imobiliarias em sao paulo,2
+imobiliária melo imóveis,1
+imobiliária perto de mim,1
+imoveis em perdizes,1
+imóveis higienópolis,3
+kumpera,0
+melo imoveis campo bom,0
+obras modernistas arquitetura,2
+venda apartamento higienopolis,1
+aluguel apartamento higienopolis sp,0
+aluguel apto higienopolis,1
+aluguel higienopolis sao paulo,0
+aluguel higienópolis,1
+apartamento 3 quartos higienopolis,0
+apartamento a venda em perdizes sp,0
+apartamento alugar higienopolis sao paulo,2
+apartamento de luxo em sp preço,2
+apartamento de luxo em são paulo,2
+apartamento em higienopolis a venda,1
+apartamento higienopolis sao paulo,2
+apartamento higienópolis sp aluguel,2
+apartamento luxo são paulo,2
+apartamento para alugar higienópolis,2
+apartamento para alugar higienópolis sp,1
+apartamento para reforma,0
+apartamento perdizes a venda,0
+apartamento perdizes aluguel,0
+apartamento perdizes comprar,1
+apartamento retrofit sp,1
+apartamento venda higienópolis,1
+apartamentos a venda perdizes,1
+apartamentos alugar higienopolis,1
+apartamentos de luxo em são paulo,2
+apartamentos em higienópolis,1
+apartamentos em higienópolis para alugar,1
+apartamentos higienopolis comprar,0
+apto a venda em higienopolis sp,1
+apto a venda em perdizes,0
+apto a venda em perdizes sp,0
+apto em perdizes,1
+apto perdizes comprar,1
+arquiteto artacho,2
+arquitetura moderna brasileira,2
+artaxo jurado,2
+avenida angélica,2
+casa estilo modernista,2
+casas a venda pacaembu sp,2
+casas modernistas brasileiras,2
+comprar casa pacaembu,0
+edificio apracs higienopolis,0
+edificio lausanne sao paulo,2
+edificio nobel,1
+edificio prudencia rino levi,2
+edifício lausanne,1
+edifício louveira,0
+edifício prudência photos,2
+higienopolis,1
+higienopolis apartamento venda,0
+higienopolis apartamentos,1
+higienopolis imobiliaria,2
+higienópolis imobiliária,0
+imobiliária perdizes aluguel,0
+imobiliária são paulo,1
+loft o que é,0
+pacaembu,2
+parque das hortênsias artacho jurado,2
+pent house,2
+penthhouse,2
+perdizes apartamento venda,0
+predios higienopolis,1
+vilanova artigas obras,2
+adolf franz heep,1
+alugar apto higienopolis,0
+aluguel apartamento higienópolis,1
+aluguel apartamento perdizes,0
+aluguel de apartamento em higienopolis sp,0
+aluguel em higienópolis,1
+aluguel em higienópolis sp,0
+aluguel em perdizes,0
+aluguel higienopolis sp,1
+apartamento 3 dormitorios,0
+apartamento 3 dormitorios higienopolis,1
+apartamento 4 dormitórios em perdizes,0
+apartamento a venda em higienopolis sp,0
+apartamento alto padrao,0
+apartamento alto padrão perdizes,1
+apartamento aluguel perdizes,0
+apartamento anos 60,1
+apartamento de alto padrão,1
+apartamento de luxo a venda em são paulo,1
+apartamento de luxo em sp,1
+apartamento de luxo sp,1
+apartamento de luxo são paulo,1
+apartamento de luxo são paulo à venda,1
+apartamento em higienopolis alugar,0
+apartamento em higienopolis venda,0
+apartamento em higienópolis para alugar,0
+apartamento higienopolis sp,0
+apartamento nas perdizes,1
+apartamento no higienopolis,0
+apartamento para alugar em higienopolis sp,0
+apartamento para alugar em perdizes,0
+apartamento para comprar perdizes,0
+apartamento penthouse,1
+apartamento perdizes alugar,0
+apartamento perdizes sao paulo,1
+apartamento perdizes venda,1
+apartamento pronto para morar em perdizes,0
+apartamento sao paulo higienopolis,1
+apartamento venda higienopolis sao paulo,0
+apartamento venda perdizes sp,0
+apartamentos a venda em higienópolis sp,0
+apartamentos a venda em perdizes sp,0
+apartamentos a venda higienopolis sao paulo,0
+apartamentos a venda perdizes sp,0
+apartamentos alto padrao,0
+apartamentos de alto padrão em são paulo,0
+apartamentos de luxo em sao paulo,1
+apartamentos de luxo em sp,1
+apartamentos de luxo são paulo,1
+apartamentos em perdizes,0
+apartamentos higienópolis aluguel,0
+apartamentos para alugar são paulo,1
+apartamentos para reformar,1
+apartamentos perdizes,1
+apartamentos perdizes aluguel,0
+apartamentos reformados,1
+apto a venda higienopolis são paulo,0
+apto a venda perdizes,0
+apto alugar higienopolis,1
+apto higienopolis venda,0
+apto para alugar em higienopolis,0
+aptos a venda higienopolis,1
+arquitetos modernistas brasileiros,1
+arquitetos modernos brasileiros,1
+arquitetura moderna brasileira obras,1
+arquitetura moderna exemplos,1
+artacho,0
+artacho jurado prédios,0
+artigas arquiteto,1
+av higienopolis 578,0
+avaliação valor imovel,0
+avenida higienopolis 578,0
+avenida higienópolis 578,0
+bairro higienopolis,0
+barao de itu,1
+casa a venda pacaembu sp,1
+casa pacaembu,0
+casa pacaembu valor,1
+casa pacaembu venda,0
+casa para alugar em higienópolis,1
+casas a venda no pacaembu sp,0
+casas do pacaembu,0
+casas modernistas,1
+casas pacaembu,0
+casas pacaembu reformadas,1
+casas para alugar em higienópolis,1
+casas para alugar higienópolis,0
+cobertura a venda em sp,0
+cobertura higienopolis sao paulo,0
+colegio rio branco,1
+colegio rio branco sp,1
+colégio rio branco cotia,1
+colégio sion,1
+com charme,0
+comprar apartamento em higienopolis,1
+comprar apartamento higienópolis,0
+comprar apartamento são paulo,1
+comprar apto higienopolis,0
+conceito loft,1
+condomínio do edifício apracs,0
+condomínio do edifício prudência,1
+condomínio do edifício residencial lausanne,0
+corretora de imoveis,1
+d melo imoveis,1
+daniel libeskind obras,0
+david libeskind obras,0
+de mello imoveis,1
+domus edificio,1
+domus historia,0
+ed itamaraty higienopolis,0
+ed.prudência,0
+edificio artacho jurado,1
+edificio bolo de noiva,1
+edificio diana higienopolis,1
+edificio itamarati,0
+edificio lausanne higienopolis,1
+edificio louveira apartamento,0
+edificio prudence,0
+edifício domus são paulo,1
+edifício itamarati,0
+edifício prudência venda,1
+empreendimento alto padrão,0
+estilo modernista,1
+franz heep obras,0
+higienopolis aluguel,0
+higienopolis apartamento,1
+higienópolis,0
+higienópolis aluguel,0
+higienópolis apartamento aluguel,0
+higienópolis mapa,0
+imagens de augusta e mello imóveis,1
+imobili,0
+imobiliaria alto padrao sao paulo,0
+imobiliaria em perdizes,0
+imobiliaria em sao paulo,1
+imobiliaria mello campo bom,1
+imobiliaria pacaembu,0
+imobiliaria perto de mim,1
+imobiliaria pinheiros,0
+imobiliaria sao paulo higienopolis,0
+imobiliarias,1
+imobiliarias em sp,1
+imobiliária augusta e mello,1
+imobiliária m boi mirim piraporinha,1
+imobiliária pacaembu,0
+imobiliária pacaembu sp,1
+imobiliária perdizes,0
+imobiliárias em perdizes,0
+imobiliárias sp,1
+imoveis a venda higienopolis sp,1
+imoveis alto padrão,0
+imoveis em higienopolis sp,0
+imoveis em sao paulo,1
+imoveis para alugar higienopolis,1
+imoveis sao paulo,1
+imovela,0
+imoves,1
+imóveis em perdizes,1
+kitnet presidente prudente,0
+leilao imoveis higienopolis,1
+libeskind,0
+locação higienopolis,1
+loft modular,0
+mapa,0
+marquesa de itu,1
+melhores imobiliárias de sp,1
+mello móveis,0
+melo imob,1
+o q e loft,0
+o que é apartamento penthouses,1
+o que é lofts,0
+o que é penthouse,1
+o que é penthouse?,1
+o que é um loft,0
+obras arquitetônicas brasileiras,1
+oq e loft,0
+pacaembu bairro sp,1
+palacete higienópolis,0
+panthouse,1
+pent haouse,0
+penthose,0
+perdizes aluguel,0
+perdizes apartamento,1
+petnhouse,1
+predio artacho jurado,0
+predio bolo de noiva,0
+predio higienopolis,0
+predios artacho jurado,0
+predios de artacho jurado,0
+"qual o metrô mais próximo da avenida angélica, 1045",1
+rino levi causa da morte,1
+ultimo andar de um predio,1
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Nome do evento,Contagem de eventos
+page_view,121777
+user_engagement,21018
+session_start,23471
+scroll,10751
+first_visit,15294
+form_submit,35
+form_start,227
+click,392
+Cliques Whatsapp,370
+whatsapp_click_button,331
+envio_formulario,205
+
+# Data de início: 20250101
+# Data de término: 20250429
+Nome do evento,Contagem de eventos
+page_view,82419
+user_engagement,72796
+session_start,13826
+scroll,14612
+first_visit,8151
+form_submit,9877
+form_start,7353
+click,669
+Cliques Whatsapp,649
+whatsapp_click_button,0
+envio_formulario,0
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Nº dia,"Busca Imóveis, encontre o imóvel que você procura",Detalhe do Imóvel - IMOBILIARIA MELLO IMOVEIS,Mello Imóveis | Especializada em Imóveis em Higienópolis,"Apartamento à venda em Higienópolis, bairro nobre em São Paulo",Apartamento para alugar Higienópolis - IMOBILIARIA MELLO IMOVEIS
+0000,147,0,28,7,0
+0001,181,0,38,4,0
+0002,337,0,71,3,0
+0003,235,0,64,5,0
+0004,431,0,80,25,0
+0005,333,0,121,17,0
+0006,425,0,90,7,0
+0007,444,0,95,80,0
+0008,341,0,92,35,0
+0009,461,0,60,8,0
+0010,209,0,51,24,0
+0011,327,0,80,24,0
+0012,580,0,130,13,0
+0013,306,0,101,18,0
+0014,365,0,100,5,0
+0015,439,0,105,17,0
+0016,272,0,67,23,0
+0017,453,0,96,106,0
+0018,271,0,108,13,0
+0019,681,0,135,40,0
+0020,427,0,95,18,0
+0021,371,0,129,47,0
+0022,432,0,138,15,0
+0023,479,0,105,42,0
+0024,415,0,117,52,0
+0025,641,0,108,29,0
+0026,480,0,147,118,0
+0027,338,0,97,8,0
+0028,375,0,96,48,0
+0029,449,0,104,9,0
+0030,231,0,57,24,0
+0031,388,0,141,24,0
+0032,789,0,154,70,0
+0033,460,0,108,20,0
+0034,458,0,124,70,0
+0035,380,0,97,11,0
+0036,437,0,111,5,0
+0037,473,0,104,67,0
+0038,758,0,201,28,0
+0039,712,0,162,53,0
+0040,674,0,114,57,0
+0041,530,0,137,24,0
+0042,538,0,114,14,0
+0043,398,0,82,72,0
+0044,211,0,79,136,0
+0045,245,0,45,85,0
+0046,482,0,73,12,0
+0047,359,0,90,95,0
+0048,357,0,92,29,0
+0049,323,0,101,11,0
+0050,661,0,119,41,0
+0051,447,0,103,46,0
+0052,441,0,81,18,0
+0053,516,0,137,104,0
+0054,391,0,70,15,0
+0055,350,0,95,18,0
+0056,676,0,138,27,0
+0057,332,0,98,40,0
+0058,533,0,99,23,0
+0059,471,0,99,30,0
+0060,357,0,84,16,0
+0061,620,1,114,20,0
+0062,416,0,108,14,0
+0063,258,0,89,10,0
+0064,276,0,73,32,0
+0065,343,0,82,46,0
+0066,430,0,78,35,0
+0067,523,0,136,42,0
+0068,711,0,141,19,0
+0069,355,0,80,26,0
+0070,493,0,99,92,0
+0071,354,0,88,25,0
+0072,441,0,103,40,0
+0073,303,0,68,26,0
+0074,547,0,133,89,0
+0075,418,0,103,15,0
+0076,384,0,102,20,0
+0077,374,0,98,3,0
+0078,225,0,78,76,0
+0079,432,0,93,6,0
+0080,549,0,86,55,0
+0081,366,0,105,49,0
+0082,410,0,95,7,0
+0083,416,0,102,50,0
+0084,416,0,116,14,0
+0085,288,0,78,21,0
+0086,357,0,85,38,0
+0087,391,0,99,25,0
+0088,437,0,101,6,0
+0089,380,0,93,17,0
+0090,344,0,100,9,0
+0091,305,0,69,3,0
+0092,283,0,77,47,0
+0093,551,0,108,24,0
+0094,420,0,94,10,0
+0095,468,0,114,59,0
+0096,411,0,97,21,0
+0097,402,0,111,4,0
+0098,395,0,118,33,0
+0099,272,0,101,60,0
+0100,236,0,57,22,0
+0101,335,0,92,20,0
+0102,554,0,143,15,0
+0103,539,0,128,20,0
+0104,303,0,101,13,0
+0105,562,0,99,77,0
+0106,331,0,108,78,0
+0107,367,0,68,34,0
+0108,289,0,106,65,0
+0109,403,0,119,86,0
+0110,493,0,139,68,0
+0111,457,0,111,17,0
+0112,375,0,87,6,0
+0113,315,0,106,52,0
+0114,371,0,98,59,0
+0115,496,0,90,48,0
+0116,468,0,126,104,0
+0117,399,0,106,5,0
+0118,63,0,17,1,0
+
+# Data de início: 20250101
+# Data de término: 20250429
+Nº dia,"Busca Imóveis, encontre o imóvel que você procura",Detalhe do Imóvel - IMOBILIARIA MELLO IMOVEIS,Mello Imóveis | Especializada em Imóveis em Higienópolis,"Apartamento à venda em Higienópolis, bairro nobre em São Paulo",Apartamento para alugar Higienópolis - IMOBILIARIA MELLO IMOVEIS
+0000,219,192,26,93,2
+0001,198,204,56,49,1
+0002,211,173,37,52,4
+0003,209,149,69,31,1
+0004,94,130,41,79,0
+0005,442,422,83,144,0
+0006,193,188,84,35,9
+0007,391,293,88,14,10
+0008,173,88,65,24,1
+0009,39,80,16,90,1
+0010,183,143,68,18,0
+0011,261,192,86,40,2
+0012,499,376,158,77,0
+0013,328,212,108,21,6
+0014,275,186,105,32,4
+0015,410,295,113,24,20
+0016,651,469,158,51,3
+0017,450,346,187,17,4
+0018,530,396,141,28,8
+0019,425,348,99,19,4
+0020,258,218,116,11,0
+0021,169,136,112,4,0
+0022,330,228,107,1,1
+0023,189,161,60,8,0
+0024,236,214,121,5,2
+0025,271,166,58,20,4
+0026,251,190,83,18,6
+0027,416,258,166,2,6
+0028,504,448,164,29,2
+0029,252,228,92,2,1
+0030,0,0,0,0,0
+0031,0,0,0,0,0
+0032,0,0,0,0,0
+0033,0,0,0,0,0
+0034,0,0,0,0,0
+0035,0,0,0,0,0
+0036,0,0,0,0,0
+0037,0,0,0,0,0
+0038,0,0,0,0,0
+0039,0,0,0,0,0
+0040,0,0,0,0,0
+0041,0,0,0,0,0
+0042,0,0,0,0,0
+0043,123,169,69,7,4
+0044,405,316,126,11,12
+0045,709,495,104,49,17
+0046,378,269,100,12,14
+0047,773,560,132,49,29
+0048,571,445,117,36,1
+0049,222,199,73,10,12
+0050,518,358,107,5,13
+0051,418,327,140,5,4
+0052,411,316,80,1,6
+0053,317,215,70,17,20
+0054,356,311,94,27,11
+0055,217,291,60,14,5
+0056,352,256,63,7,23
+0057,333,335,74,5,17
+0058,270,216,87,11,7
+0059,174,133,50,9,0
+0060,156,141,61,13,3
+0061,172,128,63,12,2
+0062,257,179,63,23,6
+0063,288,212,73,8,1
+0064,167,143,59,6,6
+0065,241,172,78,48,1
+0066,237,184,49,13,11
+0067,343,313,64,26,4
+0068,416,263,88,8,8
+0069,360,239,97,19,3
+0070,291,221,69,15,15
+0071,338,326,79,113,9
+0072,310,240,68,13,20
+0073,310,231,64,8,3
+0074,274,280,46,62,7
+0075,315,263,109,14,1
+0076,528,551,94,25,14
+0077,473,429,83,59,1
+0078,331,246,58,10,7
+0079,218,170,67,21,0
+0080,272,122,82,12,10
+0081,375,292,97,27,2
+0082,381,287,114,12,9
+0083,184,192,66,23,2
+0084,400,303,135,45,5
+0085,329,310,95,67,1
+0086,320,209,125,24,4
+0087,248,173,127,19,8
+0088,525,391,172,20,7
+0089,428,351,135,9,26
+0090,299,278,60,3,5
+0091,338,290,75,2,5
+0092,417,258,106,11,23
+0093,474,292,102,19,2
+0094,440,323,146,11,6
+0095,461,334,134,23,12
+0096,497,382,117,15,30
+0097,519,446,115,67,17
+0098,163,156,72,4,19
+0099,325,282,95,60,4
+0100,340,200,57,3,5
+0101,380,229,107,18,6
+0102,458,289,93,23,1
+0103,363,283,125,7,7
+0104,321,275,123,6,24
+0105,182,140,95,4,6
+0106,149,133,57,9,7
+0107,312,203,80,43,2
+0108,264,206,129,8,3
+0109,228,186,129,10,4
+0110,226,165,85,3,0
+0111,398,235,117,30,17
+0112,302,326,111,2,15
+0113,442,309,73,9,22
+0114,384,238,61,22,5
+0115,575,411,155,86,5
+0116,505,324,134,4,3
+0117,714,531,146,23,4
+0118,565,481,124,49,12
+
+#  
+# Data de início: 20260101
+# Data de término: 20260429
+Origem da campanha manual da sessão,Sessões
+google,9569
+ig,1359
+linktr.ee,6
+imoveis.novovista.com.br,138
+facebook.com,181
+bing,207
+br.search.yahoo.com,73
+m.facebook.com,132
+serprobot.com,66
+chatgpt.com,41
+keep.google.com,25
+l.instagram.com,11
+youtube.com,9
+imoveis.mitula.com.br,0
+easydinheiro.com,0
+search.google.com,20
+duckduckgo,13
+cyberappnews.com,0
+gemini.google.com,15
+googleads.g.doubleclick.net,0
+reidoplacar.com,0
+trends.glance.com,0
+investidor.net,0
+dinheiromoney.com,0
+ecosia.org,4
+l.facebook.com,0
+anotheryes.com,0
+instagram.com,5
+investimentos.receitasmania.com,0
+lm.facebook.com,1
+mail.google.com,1
+manualdacozinha.com,0
+organizzei.com.br,0
+statics.teams.cdn.office.net,3
+yahoo,2
+12fc922c56a23f355212555a76cbcb2d.safeframe.googlesyndication.com,0
+brokers.eemovel.com.br,0
+dicasmais.com.br,0
+utua.com.br,0
+21f28f6ab52b15964ff11e43de0283e5.safeframe.googlesyndication.com,0
+5ce987418dd938890a207183aa88e43a.safeframe.googlesyndication.com,0
+8ee05730f775ec7446507ee408635819.safeframe.googlesyndication.com,0
+a42e717e73b7356c1e3b47ac834de9d1.safeframe.googlesyndication.com,0
+a9f8eb2feb38561c8d54f0b2eacf475f.safeframe.googlesyndication.com,0
+agenciainforma.app.br,0
+app.clickup.com,0
+cen2016.com.br,0
+dedi.vistasite.com.br:2087,0
+estadao.com.br,0
+insistimento.com.br,2
+l.wl.co,2
+lance.com.br,0
+meufinanceiro.org,0
+perplexity.ai,2
+portalcasamentos.com,0
+017dd3c5d513dfb06e6f0d5de7cfa6a4.safeframe.googlesyndication.com,0
+03edcd502846da474b95f7078066447b.safeframe.googlesyndication.com,0
+09dda2c7843902cfbe17aca678e5d5e2.safeframe.googlesyndication.com,0
+0cfc4d29166994fe46848448c9255377.safeframe.googlesyndication.com,0
+0e054b25f6bea8a14a5568ae9108ad02.safeframe.googlesyndication.com,0
+13621aedb5603fedf7bed019a3906381.safeframe.googlesyndication.com,0
+137c26a3e5a12e820ad1f910a900d142.safeframe.googlesyndication.com,0
+1485857ef313afb7757d39881287df05.safeframe.googlesyndication.com,0
+17795d7e7febcdfd4b276121eb56f6c9.safeframe.googlesyndication.com,0
+17bf27f2e5dcbf22e5e11ad50bfb66b7.safeframe.googlesyndication.com,0
+185a96e4cec701bd336101b9c1cca2e7.safeframe.googlesyndication.com,0
+19fe92d8cbaec7d7b5b346304982622d.safeframe.googlesyndication.com,0
+2b232a07920d60809ef0ae41a5a9c6d1.safeframe.googlesyndication.com,0
+2ca6823f1d2908b8bed088824ccb4518.safeframe.googlesyndication.com,0
+31f130ced92afd375befcc9ec158a118.safeframe.googlesyndication.com,0
+34273b0fdb04336895e055578ae49096.safeframe.googlesyndication.com,0
+3820c54310c357b6d9fbf1ba3fe57d07.safeframe.googlesyndication.com,0
+38984161cb7282b53efa073e7991ae93.safeframe.googlesyndication.com,0
+3a2846c020182078052918849829668e.safeframe.googlesyndication.com,0
+3aa31a4c2255e79675bca3ae77690b68.safeframe.googlesyndication.com,0
+3d00225a70dadff889095937791978db.safeframe.googlesyndication.com,0
+3f4f9fb2cf6ce1c03e4790ffc2f1ef2b.safeframe.googlesyndication.com,0
+44d15943ff4cd681a96689dd0161d6cb.safeframe.googlesyndication.com,0
+48e50e2f5ec3d267f246709279f309f1.safeframe.googlesyndication.com,0
+48f011deaeb6b6986fb67df873d1eb6f.safeframe.googlesyndication.com,0
+4d90ef266c9d68ef2af707e2a10e32bb.safeframe.googlesyndication.com,0
+4dd9a09e63b2ac69246fd8f5537386f5.safeframe.googlesyndication.com,0
+4f84eaf75d4f553df06a9a55bddec2df.safeframe.googlesyndication.com,0
+54dcac567914c6dbcb0a0ac73b6334af.safeframe.googlesyndication.com,0
+551817226fa2a9c14b679354c0cdf5bd.safeframe.googlesyndication.com,0
+5667aa8414f549b9718f6141cfa8c5a7.safeframe.googlesyndication.com,0
+5901a1753487699d13c247f6cca2c0e2.safeframe.googlesyndication.com,0
+5bfbdfda6377b64061fe9eefe78cb177.safeframe.googlesyndication.com,0
+5db8ba641ee9f0c7abf7a4ceeaf9c6b2.safeframe.googlesyndication.com,0
+69b4efa1b1ac733cc991d1cd681633a0.safeframe.googlesyndication.com,0
+6a6b98cbcb41091ca946ece7db568819.safeframe.googlesyndication.com,0
+6af9b7e77b3f88c6fd178b17843e602b.safeframe.googlesyndication.com,0
+717b548700caca2ba0745b3ad1a160c5.safeframe.googlesyndication.com,0
+77d50c5c5682e7c310374dec1447d182.safeframe.googlesyndication.com,0
+7d3c2d009995c023fb8ec703f058a6d2.safeframe.googlesyndication.com,0
+80f7161e42305282dbe386486187c783.safeframe.googlesyndication.com,0
+884cad493362e1929fb4884e954e9f5d.safeframe.googlesyndication.com,0
+88c028c469e6ab9ed80da97b7f698dc9.safeframe.googlesyndication.com,0
+8ae010c32ce647597ed75cbd5fbd52ae.safeframe.googlesyndication.com,0
+935916a12190f1d5389f6511ffc3e416.safeframe.googlesyndication.com,0
+95cff173c46efb8935f05f021609ec87.safeframe.googlesyndication.com,0
+9760d1a6d4494d1f2da6fce15376292e.safeframe.googlesyndication.com,0
+97761203ddcf6571ae963adcd4e06414.safeframe.googlesyndication.com,0
+99fd0f3eeeef6a31807ab2d0178a2de4.safeframe.googlesyndication.com,0
+9cc284ea8d83f48347b407df4f5f900b.safeframe.googlesyndication.com,0
+a1c5c7183120e44090da41e8909752ed.safeframe.googlesyndication.com,0
+ab03a74620847259bfc8ce3079221a88.safeframe.googlesyndication.com,0
+ac72669b607843a09a31bcb31d856297.safeframe.googlesyndication.com,0
+acordocerto.com.br,0
+ads.google.com,0
+alfabellerecreio.com.br,0
+altotieteweb.com.br,0
+b1ab54d73e1a441abb011c7601655beb.safeframe.googlesyndication.com,0
+ba.olx.com.br,0
+bce391d0d400c2940797b9fc9f201073.safeframe.googlesyndication.com,0
+behance.net,0
+bv4.top,0
+c4b83e86c1f343a69b0c1e034c4641fd.safeframe.googlesyndication.com,0
+c5b9e2b6b93a525f948aa13de39535b0.safeframe.googlesyndication.com,0
+c8ba9e1609f9357700f272975257f492.safeframe.googlesyndication.com,0
+cachoeiratropical.com.br,0
+cec3a29e404fa47052633722fa01fe20.safeframe.googlesyndication.com,0
+celucine.com.br,0
+credtips.net,0
+d097481cdd843cf5219d2cb1b5ac50dc.safeframe.googlesyndication.com,0
+d587eaf09ee6e0db60aa70bc43647743.safeframe.googlesyndication.com,0
+diariodolitoral.com.br,0
+diariodorio.com,0
+donaempoderada.com.br,0
+e03f9203d18b7a40d74aada3d6b24768.safeframe.googlesyndication.com,0
+e5102fabbffac2e7bcb80f21ae2b44c9.safeframe.googlesyndication.com,0
+e6fd343cf78258cc768da15ed69099a2.safeframe.googlesyndication.com,0
+e7cdfc313a564b364068aa61c818b7c7.safeframe.googlesyndication.com,0
+econodata.com.br,0
+emprestimo.genialcredito.com,0
+emprestimo.sofinancas.com,0
+exame-com.cdn.ampproject.org,0
+exame.com,0
+f02dd60e2eb25c37918e04f4f1965b95.safeframe.googlesyndication.com,0
+f3631906b11f8f9f5beef88ed8d5d9de.safeframe.googlesyndication.com,0
+f8ca5ea127e9dde2bb96c4bb78883f75.safeframe.googlesyndication.com,0
+f92ae7bb327524e084c8aecf8d077c97.safeframe.googlesyndication.com,0
+fatura-facil.claro.com.br,0
+fdc74a5e16bcb0bb389341418efc5e63.safeframe.googlesyndication.com,0
+ff977d7ef82b281c5bf270446fbb2e93.safeframe.googlesyndication.com,0
+ffb75509d3b352be13041f2c3001d76e.safeframe.googlesyndication.com,0
+financas.valorizeinoticias.com,0
+four.gamecraver.com,0
+fr.search.yahoo.com,0
+googleadservices.com,0
+helpcartao.com,0
+idea7top.com,0
+ideiasauto.com.br,0
+imovel.premierwanderlust.com,0
+likemagazine.com.br,0
+linkedin.com,0
+loft-config.web.app,0
+m.nearbyme.io,0
+manus.im,1
+multsai.com.br,0
+oglobo.globo.com,0
+portalunicsul.com.br,0
+saiunojornal.com.br,0
+search.avastbrowser.com,1
+seucreditodigital.com.br,0
+sp.olx.com.br,0
+teatrobrigadeiro.com.br,1
+uk.search.yahoo.com,1
+virid.com.br,0
+vivacaismaua.com.br,0
+
+# Data de início: 20250101
+# Data de término: 20250429
+Origem da campanha manual da sessão,Sessões
+google,8039
+ig,0
+linktr.ee,822
+imoveis.novovista.com.br,392
+facebook.com,223
+bing,161
+br.search.yahoo.com,95
+m.facebook.com,15
+serprobot.com,17
+chatgpt.com,19
+keep.google.com,0
+l.instagram.com,14
+youtube.com,15
+imoveis.mitula.com.br,23
+easydinheiro.com,20
+search.google.com,0
+duckduckgo,3
+cyberappnews.com,15
+gemini.google.com,0
+googleads.g.doubleclick.net,15
+reidoplacar.com,13
+trends.glance.com,8
+investidor.net,7
+dinheiromoney.com,6
+ecosia.org,2
+l.facebook.com,6
+anotheryes.com,5
+instagram.com,0
+investimentos.receitasmania.com,5
+lm.facebook.com,3
+mail.google.com,3
+manualdacozinha.com,4
+organizzei.com.br,4
+statics.teams.cdn.office.net,1
+yahoo,2
+12fc922c56a23f355212555a76cbcb2d.safeframe.googlesyndication.com,3
+brokers.eemovel.com.br,3
+dicasmais.com.br,3
+utua.com.br,3
+21f28f6ab52b15964ff11e43de0283e5.safeframe.googlesyndication.com,2
+5ce987418dd938890a207183aa88e43a.safeframe.googlesyndication.com,2
+8ee05730f775ec7446507ee408635819.safeframe.googlesyndication.com,2
+a42e717e73b7356c1e3b47ac834de9d1.safeframe.googlesyndication.com,2
+a9f8eb2feb38561c8d54f0b2eacf475f.safeframe.googlesyndication.com,2
+agenciainforma.app.br,2
+app.clickup.com,2
+cen2016.com.br,2
+dedi.vistasite.com.br:2087,2
+estadao.com.br,2
+insistimento.com.br,0
+l.wl.co,0
+lance.com.br,2
+meufinanceiro.org,2
+perplexity.ai,0
+portalcasamentos.com,2
+017dd3c5d513dfb06e6f0d5de7cfa6a4.safeframe.googlesyndication.com,1
+03edcd502846da474b95f7078066447b.safeframe.googlesyndication.com,1
+09dda2c7843902cfbe17aca678e5d5e2.safeframe.googlesyndication.com,1
+0cfc4d29166994fe46848448c9255377.safeframe.googlesyndication.com,1
+0e054b25f6bea8a14a5568ae9108ad02.safeframe.googlesyndication.com,1
+13621aedb5603fedf7bed019a3906381.safeframe.googlesyndication.com,1
+137c26a3e5a12e820ad1f910a900d142.safeframe.googlesyndication.com,1
+1485857ef313afb7757d39881287df05.safeframe.googlesyndication.com,1
+17795d7e7febcdfd4b276121eb56f6c9.safeframe.googlesyndication.com,1
+17bf27f2e5dcbf22e5e11ad50bfb66b7.safeframe.googlesyndication.com,1
+185a96e4cec701bd336101b9c1cca2e7.safeframe.googlesyndication.com,1
+19fe92d8cbaec7d7b5b346304982622d.safeframe.googlesyndication.com,1
+2b232a07920d60809ef0ae41a5a9c6d1.safeframe.googlesyndication.com,1
+2ca6823f1d2908b8bed088824ccb4518.safeframe.googlesyndication.com,1
+31f130ced92afd375befcc9ec158a118.safeframe.googlesyndication.com,1
+34273b0fdb04336895e055578ae49096.safeframe.googlesyndication.com,1
+3820c54310c357b6d9fbf1ba3fe57d07.safeframe.googlesyndication.com,1
+38984161cb7282b53efa073e7991ae93.safeframe.googlesyndication.com,1
+3a2846c020182078052918849829668e.safeframe.googlesyndication.com,1
+3aa31a4c2255e79675bca3ae77690b68.safeframe.googlesyndication.com,1
+3d00225a70dadff889095937791978db.safeframe.googlesyndication.com,1
+3f4f9fb2cf6ce1c03e4790ffc2f1ef2b.safeframe.googlesyndication.com,1
+44d15943ff4cd681a96689dd0161d6cb.safeframe.googlesyndication.com,1
+48e50e2f5ec3d267f246709279f309f1.safeframe.googlesyndication.com,1
+48f011deaeb6b6986fb67df873d1eb6f.safeframe.googlesyndication.com,1
+4d90ef266c9d68ef2af707e2a10e32bb.safeframe.googlesyndication.com,1
+4dd9a09e63b2ac69246fd8f5537386f5.safeframe.googlesyndication.com,1
+4f84eaf75d4f553df06a9a55bddec2df.safeframe.googlesyndication.com,1
+54dcac567914c6dbcb0a0ac73b6334af.safeframe.googlesyndication.com,1
+551817226fa2a9c14b679354c0cdf5bd.safeframe.googlesyndication.com,1
+5667aa8414f549b9718f6141cfa8c5a7.safeframe.googlesyndication.com,1
+5901a1753487699d13c247f6cca2c0e2.safeframe.googlesyndication.com,1
+5bfbdfda6377b64061fe9eefe78cb177.safeframe.googlesyndication.com,1
+5db8ba641ee9f0c7abf7a4ceeaf9c6b2.safeframe.googlesyndication.com,1
+69b4efa1b1ac733cc991d1cd681633a0.safeframe.googlesyndication.com,1
+6a6b98cbcb41091ca946ece7db568819.safeframe.googlesyndication.com,1
+6af9b7e77b3f88c6fd178b17843e602b.safeframe.googlesyndication.com,1
+717b548700caca2ba0745b3ad1a160c5.safeframe.googlesyndication.com,1
+77d50c5c5682e7c310374dec1447d182.safeframe.googlesyndication.com,1
+7d3c2d009995c023fb8ec703f058a6d2.safeframe.googlesyndication.com,1
+80f7161e42305282dbe386486187c783.safeframe.googlesyndication.com,1
+884cad493362e1929fb4884e954e9f5d.safeframe.googlesyndication.com,1
+88c028c469e6ab9ed80da97b7f698dc9.safeframe.googlesyndication.com,1
+8ae010c32ce647597ed75cbd5fbd52ae.safeframe.googlesyndication.com,1
+935916a12190f1d5389f6511ffc3e416.safeframe.googlesyndication.com,1
+95cff173c46efb8935f05f021609ec87.safeframe.googlesyndication.com,1
+9760d1a6d4494d1f2da6fce15376292e.safeframe.googlesyndication.com,1
+97761203ddcf6571ae963adcd4e06414.safeframe.googlesyndication.com,1
+99fd0f3eeeef6a31807ab2d0178a2de4.safeframe.googlesyndication.com,1
+9cc284ea8d83f48347b407df4f5f900b.safeframe.googlesyndication.com,1
+a1c5c7183120e44090da41e8909752ed.safeframe.googlesyndication.com,1
+ab03a74620847259bfc8ce3079221a88.safeframe.googlesyndication.com,1
+ac72669b607843a09a31bcb31d856297.safeframe.googlesyndication.com,1
+acordocerto.com.br,1
+ads.google.com,1
+alfabellerecreio.com.br,1
+altotieteweb.com.br,1
+b1ab54d73e1a441abb011c7601655beb.safeframe.googlesyndication.com,1
+ba.olx.com.br,1
+bce391d0d400c2940797b9fc9f201073.safeframe.googlesyndication.com,1
+behance.net,1
+bv4.top,1
+c4b83e86c1f343a69b0c1e034c4641fd.safeframe.googlesyndication.com,1
+c5b9e2b6b93a525f948aa13de39535b0.safeframe.googlesyndication.com,1
+c8ba9e1609f9357700f272975257f492.safeframe.googlesyndication.com,1
+cachoeiratropical.com.br,1
+cec3a29e404fa47052633722fa01fe20.safeframe.googlesyndication.com,1
+celucine.com.br,1
+credtips.net,1
+d097481cdd843cf5219d2cb1b5ac50dc.safeframe.googlesyndication.com,1
+d587eaf09ee6e0db60aa70bc43647743.safeframe.googlesyndication.com,1
+diariodolitoral.com.br,1
+diariodorio.com,1
+donaempoderada.com.br,1
+e03f9203d18b7a40d74aada3d6b24768.safeframe.googlesyndication.com,1
+e5102fabbffac2e7bcb80f21ae2b44c9.safeframe.googlesyndication.com,1
+e6fd343cf78258cc768da15ed69099a2.safeframe.googlesyndication.com,1
+e7cdfc313a564b364068aa61c818b7c7.safeframe.googlesyndication.com,1
+econodata.com.br,1
+emprestimo.genialcredito.com,1
+emprestimo.sofinancas.com,1
+exame-com.cdn.ampproject.org,1
+exame.com,1
+f02dd60e2eb25c37918e04f4f1965b95.safeframe.googlesyndication.com,1
+f3631906b11f8f9f5beef88ed8d5d9de.safeframe.googlesyndication.com,1
+f8ca5ea127e9dde2bb96c4bb78883f75.safeframe.googlesyndication.com,1
+f92ae7bb327524e084c8aecf8d077c97.safeframe.googlesyndication.com,1
+fatura-facil.claro.com.br,1
+fdc74a5e16bcb0bb389341418efc5e63.safeframe.googlesyndication.com,1
+ff977d7ef82b281c5bf270446fbb2e93.safeframe.googlesyndication.com,1
+ffb75509d3b352be13041f2c3001d76e.safeframe.googlesyndication.com,1
+financas.valorizeinoticias.com,1
+four.gamecraver.com,1
+fr.search.yahoo.com,1
+googleadservices.com,1
+helpcartao.com,1
+idea7top.com,1
+ideiasauto.com.br,1
+imovel.premierwanderlust.com,1
+likemagazine.com.br,1
+linkedin.com,1
+loft-config.web.app,1
+m.nearbyme.io,1
+manus.im,0
+multsai.com.br,1
+oglobo.globo.com,1
+portalunicsul.com.br,1
+saiunojornal.com.br,1
+search.avastbrowser.com,0
+seucreditodigital.com.br,1
+sp.olx.com.br,1
+teatrobrigadeiro.com.br,0
+uk.search.yahoo.com,0
+virid.com.br,1
+vivacaismaua.com.br,1

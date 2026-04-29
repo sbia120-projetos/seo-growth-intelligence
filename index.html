@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth Intelligence Dashboard</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon"><i data-lucide="trending-up"></i></div>
+                    <span class="logo-text">Growth Intel</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Visão Geral</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-lucide="line-chart"></i>
+                    <span>Performance SEO</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-lucide="users"></i>
+                    <span>Leads</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-lucide="target"></i>
+                    <span>Oportunidades</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-lucide="swords"></i>
+                    <span>Concorrentes</span>
+                </a>
+                <div class="nav-divider"></div>
+                <div class="nav-group-title">INTELIGÊNCIA</div>
+                <a href="#" class="nav-item ai-agent">
+                    <i data-lucide="bot"></i>
+                    <span>Analista IA</span>
+                    <span class="badge">Novo</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">WP</div>
+                    <div class="user-info">
+                        <span class="user-name">Workspace Pro</span>
+                        <span class="user-plan">Plano Enterprise</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div>
+                    <h1 class="page-title">Dashboard Executivo</h1>
+                    <p class="page-subtitle">Acompanhamento de performance de crescimento e SEO.</p>
+                </div>
+                <div class="header-actions">
+                    <div class="date-picker">
+                        <i data-lucide="calendar"></i>
+                        <span>Últimos 30 dias</span>
+                        <i data-lucide="chevron-down" class="icon-sm"></i>
+                    </div>
+                    <button class="btn btn-primary">
+                        <i data-lucide="download"></i>
+                        <span>Exportar Relatório</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- KPI Cards -->
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Sessões Orgânicas</span>
+                            <div class="kpi-icon"><i data-lucide="globe"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value" id="kpi-sessoes-organicas">124.5k</span>
+                            <div class="kpi-trend positive">
+                                <i data-lucide="arrow-up-right"></i>
+                                <span>14.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Leads Gerados</span>
+                            <div class="kpi-icon"><i data-lucide="users"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value" id="kpi-leads">3,428</span>
+                            <div class="kpi-trend positive">
+                                <i data-lucide="arrow-up-right"></i>
+                                <span>8.7%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Taxa de Conversão</span>
+                            <div class="kpi-icon"><i data-lucide="percent"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value" id="kpi-conversao">2.75%</span>
+                            <div class="kpi-trend negative">
+                                <i data-lucide="arrow-down-right"></i>
+                                <span>1.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">CTR Médio</span>
+                            <div class="kpi-icon"><i data-lucide="mouse-pointer-click"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value">4.12%</span>
+                            <div class="kpi-trend positive">
+                                <i data-lucide="arrow-up-right"></i>
+                                <span>0.4%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Keywords no Top 3</span>
+                            <div class="kpi-icon"><i data-lucide="award"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value">184</span>
+                            <div class="kpi-trend positive">
+                                <i data-lucide="arrow-up-right"></i>
+                                <span>24 kwds</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Índice de Crescimento</span>
+                            <div class="kpi-icon ai-icon"><i data-lucide="zap"></i></div>
+                        </div>
+                        <div class="kpi-body">
+                            <span class="kpi-value">92/100</span>
+                            <div class="kpi-trend positive">
+                                <span>Saudável</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chart & AI Summary -->
+                <div class="middle-grid">
+                    <div class="card chart-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Evolução de Performance</h3>
+                            <div class="chart-legend">
+                                <div class="legend-item"><span class="dot organic"></span> Tráfego Orgânico</div>
+                                <div class="legend-item"><span class="dot leads"></span> Leads</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="card ai-summary-card glass-panel">
+                        <div class="card-header ai-header">
+                            <div class="ai-title">
+                                <i data-lucide="sparkles"></i>
+                                <h3>Resumo Analista IA</h3>
+                            </div>
+                            <span class="badge ai-badge">Autopilot</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="ai-insight ai-positive">
+                                <strong>Crescimentos:</strong> A página "Guia de Automação B2B" teve um salto de 45% em tráfego após alcançar a 2ª posição no Google para "automação b2b".
+                            </div>
+                            <div class="ai-insight ai-negative">
+                                <strong>Quedas:</strong> Notamos uma retração de 12% no CTR médio na categoria "Preços". Recomendada revisão de Title Tags.
+                            </div>
+                            <div class="ai-insight ai-opportunity">
+                                <strong>Oportunidades Rápidas:</strong> 5 páginas de fundo de funil estão na posição 4-6. Pequenos ajustes de on-page podem trazê-las ao top 3, aumentando leads em até +150/mês.
+                            </div>
+                            <div class="ai-insight ai-strategy">
+                                <strong>Recomendação Estratégica:</strong> Focar construção de backlinks para o cluster de "Inteligência de Mercado" neste trimestre.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlights -->
+                <div class="highlights-grid">
+                    <div class="card highlight-card highlight-positive">
+                        <div class="card-header">
+                            <h3 class="card-title"><i data-lucide="trending-up" class="text-success"></i> O que Melhorou</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="highlight-list">
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Blog de Produto</span>
+                                        <span class="hl-desc">Aumento de +28% em sessões orgânicas vs mês anterior.</span>
+                                    </div>
+                                    <span class="hl-value text-success">+28%</span>
+                                </li>
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Conversão Landing Page X</span>
+                                        <span class="hl-desc">Otimização de CTA resultou em salto de conversão.</span>
+                                    </div>
+                                    <span class="hl-value text-success">+4.2%</span>
+                                </li>
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Velocidade do Site</span>
+                                        <span class="hl-desc">Core Web Vitals agora 100% no verde.</span>
+                                    </div>
+                                    <span class="hl-value text-success">LCP 1.2s</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card highlight-card highlight-negative">
+                        <div class="card-header">
+                            <h3 class="card-title"><i data-lucide="trending-down" class="text-danger"></i> O que Piorou</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="highlight-list">
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Páginas de Integrações</span>
+                                        <span class="hl-desc">Perda de rankings para termos de alta cauda.</span>
+                                    </div>
+                                    <span class="hl-value text-danger">-14%</span>
+                                </li>
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Rejeição no Mobile</span>
+                                        <span class="hl-desc">Aumento da taxa de rejeição em dispositivos iOS.</span>
+                                    </div>
+                                    <span class="hl-value text-danger">+5.1%</span>
+                                </li>
+                                <li>
+                                    <div class="hl-content">
+                                        <span class="hl-item">Leads Qualificados</span>
+                                        <span class="hl-desc">Queda no volume de MQLs apesar do tráfego estável.</span>
+                                    </div>
+                                    <span class="hl-value text-danger">-8%</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tables -->
+                <div class="tables-grid">
+                    <div class="card table-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Páginas com Maior Resultado</h3>
+                            <button class="btn btn-ghost btn-sm">Ver todas</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Página</th>
+                                        <th>Sessões</th>
+                                        <th>Leads</th>
+                                        <th>Conversão</th>
+                                        <th>Tendência</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="top-pages-tbody">
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/ferramentas/gerador-insights</span>
+                                                <i data-lucide="external-link" class="icon-xs"></i>
+                                            </div>
+                                        </td>
+                                        <td>14,520</td>
+                                        <td>842</td>
+                                        <td>5.8%</td>
+                                        <td><div class="trend-cell positive"><i data-lucide="trending-up"></i></div></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/blog/estrategias-saas-2026</span>
+                                                <i data-lucide="external-link" class="icon-xs"></i>
+                                            </div>
+                                        </td>
+                                        <td>12,305</td>
+                                        <td>412</td>
+                                        <td>3.3%</td>
+                                        <td><div class="trend-cell positive"><i data-lucide="trending-up"></i></div></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/precos</span>
+                                                <i data-lucide="external-link" class="icon-xs"></i>
+                                            </div>
+                                        </td>
+                                        <td>8,940</td>
+                                        <td>1,204</td>
+                                        <td>13.4%</td>
+                                        <td><div class="trend-cell neutral"><i data-lucide="minus"></i></div></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/cases/empresa-xpto</span>
+                                                <i data-lucide="external-link" class="icon-xs"></i>
+                                            </div>
+                                        </td>
+                                        <td>4,120</td>
+                                        <td>230</td>
+                                        <td>5.5%</td>
+                                        <td><div class="trend-cell negative"><i data-lucide="trending-down"></i></div></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="card table-card table-opportunities">
+                        <div class="card-header">
+                            <h3 class="card-title">Oportunidades SEO</h3>
+                            <button class="btn btn-ghost btn-sm">Ver todas</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Página</th>
+                                        <th>Problema</th>
+                                        <th>Impacto</th>
+                                        <th>Prioridade</th>
+                                        <th>Próxima ação</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/integracoes</span>
+                                            </div>
+                                        </td>
+                                        <td>Keyword principal pos #5</td>
+                                        <td>Alto (+5k sessões)</td>
+                                        <td><span class="status-badge high">Alta</span></td>
+                                        <td><button class="btn btn-outline btn-xs">Otimizar On-page</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/blog/crm-vs-erp</span>
+                                            </div>
+                                        </td>
+                                        <td>Baixo CTR (1.2%)</td>
+                                        <td>Médio (+800 sessões)</td>
+                                        <td><span class="status-badge medium">Média</span></td>
+                                        <td><button class="btn btn-outline btn-xs">Ajustar Title/Meta</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/produto/analytics</span>
+                                            </div>
+                                        </td>
+                                        <td>Sem links internos</td>
+                                        <td>Alto (Autoridade)</td>
+                                        <td><span class="status-badge high">Alta</span></td>
+                                        <td><button class="btn btn-outline btn-xs">Adicionar Links</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="url-cell">
+                                                <span class="url-path">/sobre</span>
+                                            </div>
+                                        </td>
+                                        <td>LCP Lento (3.5s)</td>
+                                        <td>Baixo</td>
+                                        <td><span class="status-badge low">Baixa</span></td>
+                                        <td><button class="btn btn-outline btn-xs">Comprimir Imagens</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
